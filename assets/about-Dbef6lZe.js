@@ -1,4 +1,4 @@
-import{l as e,o as t,s as n}from"./index-B5wlNnve.js";var r={title:`Project`,async mount(r){let i=await e(),a=i.estimate_bzd,o=i.open_decisions_open;r.innerHTML=`<section class="wrap" style="padding-top:2.2rem">
+import{c as e,s as t,u as n}from"./index-OIz9KB1V.js";var r={title:`Project`,async mount(r){let i=await n(),a=i.estimate_bzd,o=i.open_decisions_open;r.innerHTML=`<section class="wrap" style="padding-top:2.2rem">
       <div class="eyebrow">${t(i.option)}</div><h1 style="font-size:clamp(2rem,4vw,3.2rem)">About the project</h1>
       <p>${t(i.title)} — ${t(i.option)}, a single-storey home in ${t(i.location)}. This site presents drawing issue ${t(i.issue)}, revision ${t(i.revision)}.</p>
       <p><strong>${i.status_lines.map(t).join(` · `)}</strong></p>
@@ -15,11 +15,11 @@ import{l as e,o as t,s as n}from"./index-B5wlNnve.js";var r={title:`Project`,asy
         <div>
           <h2>Preliminary estimate</h2>
           <table class="data"><tbody>
-            <tr><td>Construction, including contingency</td><td>BZD ${n(a.construction_total)}</td></tr>
-            <tr><td>Project total (adds fees, survey, permits)</td><td>BZD ${n(a.project_total)}</td></tr>
-            <tr><td>Project total with air conditioning</td><td>BZD ${n(a.project_with_ac)}</td></tr>
-            <tr><td>Owner's budget figure</td><td>BZD ${n(a.budget_target)}</td></tr>
-            <tr><th>Above the budget figure</th><th>BZD ${n(a.above_target)} (${n(a.above_target_pct,1)} %)</th></tr>
+            <tr><td>Construction, including contingency</td><td>BZD ${e(a.construction_total)}</td></tr>
+            <tr><td>Project total (adds fees, survey, permits)</td><td>BZD ${e(a.project_total)}</td></tr>
+            <tr><td>Project total with air conditioning</td><td>BZD ${e(a.project_with_ac)}</td></tr>
+            <tr><td>Owner's budget figure</td><td>BZD ${e(a.budget_target)}</td></tr>
+            <tr><th>Above the budget figure</th><th>BZD ${e(a.above_target)} (${e(a.above_target_pct,1)} %)</th></tr>
           </tbody></table>
           <p class="note" style="margin-top:.8rem"><strong>The preliminary estimate is above the owner's budget figure.</strong> The budget figure is a comparison, not a limit, and it included parking, which is excluded here. Scope and cost options are in the estimate workbook.</p>
           <p class="note" style="margin-top:.8rem">${t(a.basis)}. Rates are not quotations; a quantity surveyor's review is pending.</p>

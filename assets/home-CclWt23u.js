@@ -1,5 +1,5 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./materials-Becb8mgU.js","./index-B5wlNnve.js","./index-sO9M41O_.css"])))=>i.map(i=>d[i]);
-import{c as e,f as t,l as n,n as r,o as i,s as a,t as o}from"./index-B5wlNnve.js";var s={title:`Your Home`,async mount(s,c){let[l,u,d]=await Promise.all([n(),e().catch(()=>({items:[]})),t()]),f=d.rooms.find(e=>e.id===`RM-LDK`),p=e=>u.items.find(t=>t.id===e),m=r(),h=m.home,g=p(h.hero),_=p(h.living),v=p(h.axon),y=p(h.kitchen),b=h.dusk.map(p).find(Boolean),x=l.facts,S=(e,t=``,n=!1)=>e?`<picture>${e.avif?`<source srcset="${e.avif}" type="image/avif">`:``}<img src="${e.file}" alt="${i(e.caption)}" width="${e.w}" height="${e.h}" ${n?`fetchpriority="high"`:`loading="lazy"`} class="${t}"></picture>`:``;s.innerHTML=`
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./materials-BZZy7MBb.js","./index-OIz9KB1V.js","./index-CV64N8n9.css"])))=>i.map(i=>d[i]);
+import{c as e,l as t,n,p as r,s as i,t as a,u as o}from"./index-OIz9KB1V.js";var s={title:`Your Home`,async mount(s,c){let[l,u,d]=await Promise.all([o(),t().catch(()=>({items:[]})),r()]),f=d.rooms.find(e=>e.id===`RM-LDK`),p=e=>u.items.find(t=>t.id===e),m=n(),h=m.home,g=p(h.hero),_=p(h.living),v=p(h.axon),y=p(h.kitchen),b=h.dusk.map(p).find(Boolean),x=l.facts,S=(e,t=``,n=!1)=>e?`<picture>${e.avif?`<source srcset="${e.avif}" type="image/avif">`:``}<img src="${e.file}" alt="${i(e.caption)}" width="${e.w}" height="${e.h}" ${n?`fetchpriority="high"`:`loading="lazy"`} class="${t}"></picture>`:``;s.innerHTML=`
       <section class="hero" aria-label="Introduction">
         ${S(g,``,!0)}
         <div class="veil"></div>
@@ -18,22 +18,22 @@ import{c as e,f as t,l as n,n as r,o as i,s as a,t as o}from"./index-B5wlNnve.js
         <div class="eyebrow">At a glance</div>
         <h2 id="h-facts">A single-storey home under a split roof</h2>
         <p>Three bedrooms on one side of a top-lit hall, an open living, dining and kitchen space under a rising ceiling on the other,
-        and a covered veranda and rear terrace raised ${a(x.ffl_above_assumed_grade_m*1e3)} mm above the assumed ground.
+        and a covered veranda and rear terrace raised ${e(x.ffl_above_assumed_grade_m*1e3)} mm above the assumed ground.
         Every dimension shown here comes from the issued drawings, issue ${i(l.issue)} (revision ${i(l.revision)}).</p>
         <div class="facts" role="list">
-          <div class="fact" role="listitem"><b>${a(x.gross_floor_area_m2,1)} m²</b><span>gross floor area</span></div>
-          <div class="fact" role="listitem"><b>${a(x.covered_area_m2,1)} m²</b><span>under roof, with decks</span></div>
+          <div class="fact" role="listitem"><b>${e(x.gross_floor_area_m2,1)} m²</b><span>gross floor area</span></div>
+          <div class="fact" role="listitem"><b>${e(x.covered_area_m2,1)} m²</b><span>under roof, with decks</span></div>
           <div class="fact" role="listitem"><b>${x.bedrooms} + ${x.bathrooms}</b><span>bedrooms + bathrooms</span></div>
-          <div class="fact" role="listitem"><b>${a(x.living_ceiling_m[0],2)}–${a(x.living_ceiling_m[1],2)} m</b><span>living ceiling, raked</span></div>
-          <div class="fact" role="listitem"><b>${x.roof_pitch[0]}</b><span>roof pitch (${a(x.roof_degrees[0],1)}°)</span></div>
-          <div class="fact" role="listitem"><b>${a(x.envelope_m[0],1)} × ${a(x.envelope_m[1],2)} m</b><span>overall footprint</span></div>
+          <div class="fact" role="listitem"><b>${e(x.living_ceiling_m[0],2)}–${e(x.living_ceiling_m[1],2)} m</b><span>living ceiling, raked</span></div>
+          <div class="fact" role="listitem"><b>${x.roof_pitch[0]}</b><span>roof pitch (${e(x.roof_degrees[0],1)}°)</span></div>
+          <div class="fact" role="listitem"><b>${e(x.envelope_m[0],1)} × ${e(x.envelope_m[1],2)} m</b><span>overall footprint</span></div>
         </div>
       </section>
       <hr class="rule">
       <section class="wrap two" aria-labelledby="h-live">
         <div><div class="eyebrow">Living</div><h2 id="h-live">One room for the day</h2>
-          <p>Living, dining and kitchen share ${a(f?.area_m2??0,1)} m² under a ceiling that rises from
-          ${a(x.living_ceiling_m[0],2)} m to ${a(x.living_ceiling_m[1],2)} m at the outer side wall. Sliding doors open to the veranda at the front
+          <p>Living, dining and kitchen share ${e(f?.area_m2??0,1)} m² under a ceiling that rises from
+          ${e(x.living_ceiling_m[0],2)} m to ${e(x.living_ceiling_m[1],2)} m at the outer side wall. Sliding doors open to the veranda at the front
           and the terrace at the back, so air can cross the room.</p>
           <a class="btn" href="#/explore/RM-LDK">See it in 3D</a></div>
         ${S(_)}
@@ -48,4 +48,4 @@ import{c as e,f as t,l as n,n as r,o as i,s as a,t as o}from"./index-B5wlNnve.js
         </div>
       </section>
       <section class="wrap"><p class="note">${i(l.illustrative_note)} Structure, roof, foundations, drainage and services are subject to design and approval by
-      registered professionals. Preliminary estimate BZD ${a(l.estimate_bzd.project_total)}, which is BZD ${a(l.estimate_bzd.above_target)} above the owner's budget figure of BZD ${a(l.estimate_bzd.budget_target)} (${i(l.estimate_bzd.basis)}; <a href="#/review/project">details</a>).</p></section>`;let C=document.createElement(`div`);C.id=`materials`,s.appendChild(C),await(await o(async()=>{let{page:e}=await import(`./materials-Becb8mgU.js`);return{page:e}},__vite__mapDeps([0,1,2]),import.meta.url)).page.mount(C),c===`materials`&&C.scrollIntoView()}};export{s as page};
+      registered professionals. Preliminary estimate BZD ${e(l.estimate_bzd.project_total)}, which is BZD ${e(l.estimate_bzd.above_target)} above the owner's budget figure of BZD ${e(l.estimate_bzd.budget_target)} (${i(l.estimate_bzd.basis)}; <a href="#/review/project">details</a>).</p></section>`;let C=document.createElement(`div`);C.id=`materials`,s.appendChild(C),await(await a(async()=>{let{page:e}=await import(`./materials-BZZy7MBb.js`);return{page:e}},__vite__mapDeps([0,1,2]),import.meta.url)).page.mount(C),c===`materials`&&C.scrollIntoView()}};export{s as page};

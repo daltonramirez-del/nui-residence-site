@@ -1,0 +1,4682 @@
+{
+"note": "PROPOSED - NOT PROFESSIONALLY APPROVED. Diagrammatic positions from the issued drawings; sizes, routes and design by the registered engineer / licensed trades.",
+"sheets": [
+{
+"number": "G-001",
+"title": "COVER + SHEET INDEX"
+},
+{
+"number": "G-002",
+"title": "CODE SUMMARY + SUBMISSION LIST"
+},
+{
+"number": "G-003",
+"title": "PRELIMINARY BUILD SEQUENCE"
+},
+{
+"number": "A-001",
+"title": "SITE PLAN"
+},
+{
+"number": "A-002",
+"title": "FLOOR PLAN - DIMENSIONED"
+},
+{
+"number": "A-003",
+"title": "FURNISHED PLAN + AREA SCHEDULE"
+},
+{
+"number": "A-004",
+"title": "FRONT AND REAR ELEVATIONS"
+},
+{
+"number": "A-005",
+"title": "SIDE ELEVATIONS"
+},
+{
+"number": "A-006",
+"title": "ROOF PLAN - PITCH AND DRAINAGE"
+},
+{
+"number": "A-007",
+"title": "SECTIONS"
+},
+{
+"number": "A-008",
+"title": "REFLECTED CEILING PLAN"
+},
+{
+"number": "A-401",
+"title": "ENLARGED KITCHEN + LAUNDRY"
+},
+{
+"number": "A-402",
+"title": "ENLARGED BATHROOM PLANS"
+},
+{
+"number": "A-501",
+"title": "KITCHEN ELEVATIONS"
+},
+{
+"number": "A-502",
+"title": "ENTRANCE + STAIR DETAILS"
+},
+{
+"number": "A-503",
+"title": "CLERESTORY + FRONT SUPPORT"
+},
+{
+"number": "A-504",
+"title": "BATH + LAUNDRY ELEVATIONS"
+},
+{
+"number": "A-601",
+"title": "DOOR + WINDOW SCHEDULES"
+},
+{
+"number": "A-602",
+"title": "FINISHES + MATERIALS"
+},
+{
+"number": "A-701",
+"title": "STORM PROTECTION + ESCAPE"
+},
+{
+"number": "A-702",
+"title": "VENTILATION + SHADING STUDY"
+},
+{
+"number": "S-001",
+"title": "STRUCTURAL NOTES + DESIGN DATA"
+},
+{
+"number": "S-002",
+"title": "PROTECTION + CONNECTIONS"
+},
+{
+"number": "S-101",
+"title": "FOUNDATION AND SLAB PLAN"
+},
+{
+"number": "S-102",
+"title": "RING BEAM AND ROOF FRAMING PLAN"
+},
+{
+"number": "S-501",
+"title": "LOAD PATH AND CONNECTIONS"
+},
+{
+"number": "P-001",
+"title": "SITE SERVICES + DRAINAGE"
+},
+{
+"number": "P-002",
+"title": "PLUMBING SCHEDULES"
+},
+{
+"number": "P-101",
+"title": "PLUMBING + DRAINAGE PLAN"
+},
+{
+"number": "E-001",
+"title": "ELECTRICAL SCHEDULES"
+},
+{
+"number": "E-002",
+"title": "ELECTRICAL SINGLE-LINE"
+},
+{
+"number": "E-101",
+"title": "ELECTRICAL DEVICE LOCATION PLAN"
+},
+{
+"number": "M-101",
+"title": "AIR CONDITIONING LAYOUT"
+},
+{
+"number": "M-501",
+"title": "SERVICES SECTIONS"
+}
+],
+"walls": {
+"WL-E02": {
+"construction": "200 mm hollow concrete block (190 actual), cells grouted and reinforced to the engineer's design, 15 mm render outside, 12 mm plaster inside",
+"thickness_mm": 220,
+"kind": "exterior",
+"status": "proposed"
+},
+"WL-E03": {
+"construction": "200 mm hollow concrete block (190 actual), cells grouted and reinforced to the engineer's design, 15 mm render outside, 12 mm plaster inside; stone veneer on the veranda face",
+"thickness_mm": 220,
+"kind": "exterior",
+"status": "proposed"
+},
+"WL-E04": {
+"construction": "200 mm hollow concrete block (190 actual), cells grouted and reinforced to the engineer's design, 15 mm render outside, 12 mm plaster inside",
+"thickness_mm": 220,
+"kind": "exterior",
+"status": "proposed"
+},
+"WL-E05": {
+"construction": "200 mm hollow concrete block (190 actual), cells grouted and reinforced to the engineer's design, 15 mm render outside, 12 mm plaster inside",
+"thickness_mm": 220,
+"kind": "exterior",
+"status": "proposed"
+},
+"WL-E06": {
+"construction": "200 mm hollow concrete block (190 actual), cells grouted and reinforced to the engineer's design, 15 mm render outside, 12 mm plaster inside",
+"thickness_mm": 220,
+"kind": "exterior",
+"status": "proposed"
+},
+"WL-E07": {
+"construction": "200 mm hollow concrete block (190 actual), cells grouted and reinforced to the engineer's design, 15 mm render outside, 12 mm plaster inside",
+"thickness_mm": 220,
+"kind": "exterior",
+"status": "proposed"
+},
+"WL-E08": {
+"construction": "200 mm hollow concrete block (190 actual), cells grouted and reinforced to the engineer's design, 15 mm render outside, 12 mm plaster inside",
+"thickness_mm": 220,
+"kind": "exterior",
+"status": "proposed"
+},
+"WL-E01": {
+"construction": "200 mm hollow concrete block (190 actual), cells grouted and reinforced to the engineer's design, 15 mm render outside, 12 mm plaster inside",
+"thickness_mm": 220,
+"kind": "exterior",
+"status": "proposed"
+},
+"WL-S01": {
+"construction": "200 mm reinforced concrete block spine (carries the roof step: tall wall, by engineer)",
+"thickness_mm": 220,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I01": {
+"construction": "200 mm hollow concrete block (190 actual), plastered both faces",
+"thickness_mm": 220,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I02": {
+"construction": "150 mm hollow concrete block (140 actual), 10 mm plaster both faces",
+"thickness_mm": 160,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I03": {
+"construction": "150 mm hollow concrete block (140 actual), 10 mm plaster both faces",
+"thickness_mm": 160,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I04": {
+"construction": "150 mm hollow concrete block (140 actual), 10 mm plaster both faces",
+"thickness_mm": 160,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I10": {
+"construction": "150 mm hollow concrete block (140 actual), 10 mm plaster both faces",
+"thickness_mm": 160,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I05": {
+"construction": "200 mm hollow concrete block (190 actual), plastered both faces",
+"thickness_mm": 220,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I06": {
+"construction": "150 mm hollow concrete block (140 actual), 10 mm plaster both faces",
+"thickness_mm": 160,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I07": {
+"construction": "150 mm hollow concrete block (140 actual), 10 mm plaster both faces",
+"thickness_mm": 160,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I08": {
+"construction": "150 mm hollow concrete block (140 actual), 10 mm plaster both faces",
+"thickness_mm": 160,
+"kind": "interior",
+"status": "proposed"
+},
+"WL-I09": {
+"construction": "150 mm hollow concrete block (140 actual), 10 mm plaster both faces",
+"thickness_mm": 160,
+"kind": "interior",
+"status": "proposed"
+}
+},
+"openings": {
+"DR-01": {
+"width_mm": 1000.0,
+"height_mm": 2400.0,
+"type": "single",
+"mark": "D01",
+"status": "proposed",
+"notes": "front entry; hinged on the spine side so the open leaf rests on the blank spine face, clear of the bedroom 2 door and the cased opening (G2 review M-02); solid timber 900 leaf, glazed fanlight; storm protection: impact-rated door set, no removable panels (P4 proposal, S-002, A-701)"
+},
+"DR-02": {
+"width_mm": 3000.0,
+"height_mm": 2400.0,
+"type": "sliding",
+"mark": "D02",
+"status": "proposed",
+"notes": "living to veranda, glazed slider; impact-rated or shuttered (B20, C-B1)"
+},
+"DR-03": {
+"width_mm": 900.0,
+"height_mm": 2100.0,
+"type": "single",
+"mark": "D03",
+"status": "proposed",
+"notes": "bedroom 2"
+},
+"DR-04": {
+"width_mm": 800.0,
+"height_mm": 2100.0,
+"type": "single",
+"mark": "D04",
+"status": "proposed",
+"notes": "shared bath (opens in; lift-off hinges recommended)"
+},
+"DR-05": {
+"width_mm": 900.0,
+"height_mm": 2100.0,
+"type": "single",
+"mark": "D05",
+"status": "proposed",
+"notes": "bedroom 3 (R2: at the wardrobe end, clear of the bed)"
+},
+"DR-06": {
+"width_mm": 900.0,
+"height_mm": 2100.0,
+"type": "single",
+"mark": "D06",
+"status": "proposed",
+"notes": "master bedroom, at the hall end; hinged on the bed side so the leaf screens the bed and stays clear of the closet door (G2 review M-02, M-10)"
+},
+"DR-07": {
+"width_mm": 800.0,
+"height_mm": 2100.0,
+"type": "single",
+"mark": "D07",
+"status": "proposed",
+"notes": "walk-in closet (from master)"
+},
+"DR-08": {
+"width_mm": 800.0,
+"height_mm": 2100.0,
+"type": "single",
+"mark": "D08",
+"status": "proposed",
+"notes": "ensuite (from master); opens OUT into the bedroom (frees the ensuite floor; a person who falls inside cannot block it)"
+},
+"DR-09": {
+"width_mm": 1200.0,
+"height_mm": 2100.0,
+"type": "opening",
+"mark": "D09",
+"status": "proposed",
+"notes": "cased opening foyer to living (R2: moved beyond the open front door leaf)"
+},
+"DR-10": {
+"width_mm": 2400.0,
+"height_mm": 2400.0,
+"type": "sliding",
+"mark": "D10",
+"status": "proposed",
+"notes": "kitchen to rear terrace, glazed slider; impact-rated or shuttered; the leaf at X 8 260-9 460 (island side) is the active (sliding) leaf: the route reaches it at 1,000 (G2 closure GC-06)"
+},
+"DR-11": {
+"width_mm": 900.0,
+"height_mm": 2100.0,
+"type": "single",
+"mark": "D11",
+"status": "proposed",
+"notes": "laundry, from the dining side; opens in (no swing into the terrace route); 900 opening so the 690 washer and dryer pass (G2 closure GC-05)"
+},
+"WN-01": {
+"width_mm": 2400.0,
+"height_mm": 1500.0,
+"sill_mm": 600.0,
+"type": "fixed centre + 2 casements",
+"mark": "W01",
+"status": "proposed",
+"notes": "bedroom 2 front (approved rendering); casement = emergency escape",
+"glazing": "BY ARCHITECT"
+},
+"WN-02": {
+"width_mm": 1200.0,
+"height_mm": 1350.0,
+"sill_mm": 750.0,
+"type": "2 casements",
+"mark": "W02",
+"status": "proposed",
+"notes": "bedroom 2 side, cross-ventilation",
+"glazing": "BY ARCHITECT"
+},
+"WN-03": {
+"width_mm": 900.0,
+"height_mm": 600.0,
+"sill_mm": 1500.0,
+"type": "awning, obscure glass",
+"mark": "W03",
+"status": "proposed",
+"notes": "shared bath high window",
+"glazing": "OBSCURE, SAFETY"
+},
+"WN-04": {
+"width_mm": 2400.0,
+"height_mm": 1350.0,
+"sill_mm": 750.0,
+"type": "fixed centre + 2 casements",
+"mark": "W04",
+"status": "proposed",
+"notes": "bedroom 3; 800 casement = emergency escape (R2: 600 modules gave no margin, G2 review M-03); boards or shutters must release from inside (B39)",
+"glazing": "BY ARCHITECT"
+},
+"WN-05": {
+"width_mm": 2400.0,
+"height_mm": 1350.0,
+"sill_mm": 750.0,
+"type": "fixed centre + 2 casements",
+"mark": "W05",
+"status": "proposed",
+"notes": "master rear; casement = emergency escape; privacy glazing film optional",
+"glazing": "BY ARCHITECT"
+},
+"WN-06": {
+"width_mm": 1200.0,
+"height_mm": 1350.0,
+"sill_mm": 750.0,
+"type": "2 casements",
+"mark": "W06",
+"status": "proposed",
+"notes": "master side, cross-ventilation",
+"glazing": "BY ARCHITECT"
+},
+"WN-07": {
+"width_mm": 900.0,
+"height_mm": 600.0,
+"sill_mm": 1500.0,
+"type": "awning, obscure glass",
+"mark": "W07",
+"status": "proposed",
+"notes": "ensuite high window above the WC; P4 (N13): moved 110 left so the opening ends 50 clear of the S2 chase",
+"glazing": "OBSCURE, SAFETY"
+},
+"WN-08": {
+"width_mm": 1500.0,
+"height_mm": 2100.0,
+"sill_mm": 300.0,
+"type": "fixed + casement",
+"mark": "W08",
+"status": "proposed",
+"notes": "living front-right, widened toward the approved rendering's wide glazed unit; sill 300 = safety glazing (BBC 2406.4.3)",
+"glazing": "SAFETY"
+},
+"WN-09": {
+"width_mm": 1800.0,
+"height_mm": 1500.0,
+"sill_mm": 600.0,
+"type": "fixed centre + 2 casements",
+"mark": "W09",
+"status": "proposed",
+"notes": "living side",
+"glazing": "BY ARCHITECT"
+},
+"WN-10": {
+"width_mm": 1500.0,
+"height_mm": 1050.0,
+"sill_mm": 1050.0,
+"type": "2 casements",
+"mark": "W10",
+"status": "proposed",
+"notes": "dining (R2: the kitchen moved to the spine wall)",
+"glazing": "BY ARCHITECT"
+}
+},
+"source": "spec/NUI_RESIDENCE_MASTER.design.json (structural, electrical, mechanical, plumbing, drainage)",
+"layers": {
+"structure": {
+"name": "Structural frame and foundations",
+"count": 90,
+"drawn": 90,
+"sheet": "S-101 / S-102"
+},
+"electrical": {
+"name": "Electrical: panel, outlets, switches, alarms",
+"count": 60,
+"drawn": 59,
+"sheet": "E-101"
+},
+"lighting": {
+"name": "Lighting points",
+"count": 16,
+"drawn": 16,
+"sheet": "E-101"
+},
+"water": {
+"name": "Plumbing: water supply",
+"count": 19,
+"drawn": 5,
+"sheet": "P-101"
+},
+"drainage": {
+"name": "Drainage and wastewater",
+"count": 26,
+"drawn": 20,
+"sheet": "P-101 / P-001"
+},
+"ac": {
+"name": "Air-conditioning provisions",
+"count": 20,
+"drawn": 20,
+"sheet": "M-101"
+}
+},
+"items": [
+{
+"id": "ST-C1",
+"layer": "structure",
+"kind": "column",
+"status": "by-engineer",
+"label": "Column ST-C1",
+"box": [
+11.3,
+0.0,
+11.6,
+0.3
+],
+"z0": -0.762,
+"z1": 4.53,
+"note": "veranda front-right corner (carries the veranda edge beam)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-C2",
+"layer": "structure",
+"kind": "column",
+"status": "by-engineer",
+"label": "Column ST-C2",
+"box": [
+11.3,
+14.94,
+11.6,
+15.24
+],
+"z0": -0.762,
+"z1": 4.53,
+"note": "terrace rear corner (R2: at the corner, stair inboard; carries the high corner of the lower roof over the terrace)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-C3",
+"layer": "structure",
+"kind": "column",
+"status": "by-engineer",
+"label": "Column ST-C3",
+"box": [
+5.22,
+0.0,
+5.52,
+0.3
+],
+"z0": -0.762,
+"z1": 4.496,
+"note": "front column at the spine line (P4, N07 option A: right face on the roof step line X 5 520, so it stays under the upper roof; under the step beam, carries the upper roof edge, the step gutter and the downpipe DP-SF), sto",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-C4",
+"layer": "structure",
+"kind": "column",
+"status": "by-engineer",
+"label": "Column ST-C4",
+"box": [
+9.29,
+0.0,
+9.59,
+0.3
+],
+"z0": -0.762,
+"z1": 3.99,
+"note": "veranda column right of the entrance steps, on the line of the pier between the slider and W08 (R2)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC01",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC01 (indicative)",
+"box": [
+0.0,
+0.0,
+0.22,
+0.22
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC02",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC02 (indicative)",
+"box": [
+0.0,
+3.97,
+0.22,
+4.19
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC03",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC03 (indicative)",
+"box": [
+0.0,
+6.57,
+0.22,
+6.79
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC04",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC04 (indicative)",
+"box": [
+0.0,
+7.18,
+0.22,
+7.4
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC05",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC05 (indicative)",
+"box": [
+0.0,
+9.8,
+0.22,
+10.02
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC06",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC06 (indicative)",
+"box": [
+0.0,
+10.51,
+0.22,
+10.73
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC07",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC07 (indicative)",
+"box": [
+0.0,
+15.02,
+0.22,
+15.24
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC08",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC08 (indicative)",
+"box": [
+0.4,
+0.0,
+0.62,
+0.22
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC09",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC09 (indicative)",
+"box": [
+1.1,
+15.02,
+1.32,
+15.24
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC10",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC10 (indicative)",
+"box": [
+3.02,
+0.0,
+3.24,
+0.22
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC11",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC11 (indicative)",
+"box": [
+3.72,
+15.02,
+3.94,
+15.24
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC12",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC12 (indicative)",
+"box": [
+3.88,
+0.0,
+4.1,
+0.22
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC13",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC13 (indicative)",
+"box": [
+3.88,
+2.44,
+4.1,
+2.66
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC14",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC14 (indicative)",
+"box": [
+3.88,
+3.97,
+4.1,
+4.19
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC15",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC15 (indicative)",
+"box": [
+3.88,
+6.57,
+4.1,
+6.79
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC16",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC16 (indicative)",
+"box": [
+3.88,
+10.51,
+4.1,
+10.73
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC17",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC17 (indicative)",
+"box": [
+5.3,
+2.44,
+5.52,
+2.66
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC18",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC18 (indicative)",
+"box": [
+5.3,
+10.51,
+5.52,
+10.73
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC19",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC19 (indicative)",
+"box": [
+5.3,
+12.39,
+5.52,
+12.61
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC20",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC20 (indicative)",
+"box": [
+5.3,
+15.02,
+5.52,
+15.24
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC21",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC21 (indicative)",
+"box": [
+6.02,
+2.44,
+6.24,
+2.66
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC22",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC22 (indicative)",
+"box": [
+7.84,
+10.51,
+8.06,
+10.73
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC23",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC23 (indicative)",
+"box": [
+7.84,
+12.58,
+8.06,
+12.8
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC24",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC24 (indicative)",
+"box": [
+7.84,
+15.02,
+8.06,
+15.24
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC25",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC25 (indicative)",
+"box": [
+9.24,
+2.44,
+9.46,
+2.66
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC26",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC26 (indicative)",
+"box": [
+9.72,
+6.74,
+9.88,
+6.9
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC27",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC27 (indicative)",
+"box": [
+9.72,
+9.4,
+9.88,
+9.56
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC28",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC28 (indicative)",
+"box": [
+10.66,
+12.58,
+10.88,
+12.8
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC29",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC29 (indicative)",
+"box": [
+11.38,
+2.44,
+11.6,
+2.66
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC30",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC30 (indicative)",
+"box": [
+11.38,
+6.71,
+11.6,
+6.93
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC31",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC31 (indicative)",
+"box": [
+11.38,
+9.37,
+11.6,
+9.59
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TC32",
+"layer": "structure",
+"kind": "tie column",
+"status": "by-engineer",
+"label": "Tie column ST-TC32 (indicative)",
+"box": [
+11.38,
+12.58,
+11.6,
+12.8
+],
+"z0": 0.0,
+"z1": 2.9,
+"z_display": true,
+"note": "indicative position ASSUMED FOR COORDINATION (corner, main-wall junction or jamb of an opening >= 2 400; partition junctions merge into a main node within 300)",
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-E02",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-E02",
+"line": [
+[
+0.11,
+0.11
+],
+[
+3.99,
+0.11
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-E03",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-E03",
+"line": [
+[
+3.99,
+0.11
+],
+[
+3.99,
+2.55
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-E04",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-E04",
+"line": [
+[
+3.99,
+2.55
+],
+[
+11.49,
+2.55
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-E05",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-E05",
+"line": [
+[
+11.49,
+2.55
+],
+[
+11.49,
+12.69
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-E06",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-E06",
+"line": [
+[
+11.49,
+12.69
+],
+[
+7.95,
+12.69
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-E07",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-E07",
+"line": [
+[
+7.95,
+12.69
+],
+[
+7.95,
+15.13
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-E08",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-E08",
+"line": [
+[
+7.95,
+15.13
+],
+[
+0.11,
+15.13
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-E01",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-E01",
+"line": [
+[
+0.11,
+15.13
+],
+[
+0.11,
+0.11
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-S01",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-S01",
+"line": [
+[
+5.41,
+2.55
+],
+[
+5.41,
+15.13
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I01",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I01",
+"line": [
+[
+3.99,
+2.55
+],
+[
+3.99,
+10.62
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I02",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I02",
+"line": [
+[
+0.11,
+4.08
+],
+[
+3.99,
+4.08
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I03",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I03",
+"line": [
+[
+0.11,
+6.68
+],
+[
+3.99,
+6.68
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I04",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I04",
+"line": [
+[
+0.11,
+10.62
+],
+[
+5.41,
+10.62
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I10",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I10",
+"line": [
+[
+5.41,
+10.62
+],
+[
+7.95,
+10.62
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I05",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I05",
+"line": [
+[
+7.95,
+10.62
+],
+[
+7.95,
+12.69
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I06",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I06",
+"line": [
+[
+5.41,
+12.5
+],
+[
+7.95,
+12.5
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I07",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I07",
+"line": [
+[
+9.8,
+6.82
+],
+[
+11.49,
+6.82
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I08",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I08",
+"line": [
+[
+9.8,
+6.82
+],
+[
+9.8,
+9.48
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-F-I09",
+"layer": "structure",
+"kind": "strip_footing",
+"status": "by-engineer",
+"label": "Strip Footing on WL-I09",
+"line": [
+[
+9.8,
+9.48
+],
+[
+11.49,
+9.48
+]
+],
+"z": -1.112,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-P-C1",
+"layer": "structure",
+"kind": "pad footing",
+"status": "by-engineer",
+"label": "Pad footing under ST-C1 (indicative)",
+"box": [
+11.0,
+-0.3,
+11.9,
+0.6
+],
+"z0": -1.362,
+"z1": -1.062,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-P-C2",
+"layer": "structure",
+"kind": "pad footing",
+"status": "by-engineer",
+"label": "Pad footing under ST-C2 (indicative)",
+"box": [
+11.0,
+14.64,
+11.9,
+15.54
+],
+"z0": -1.362,
+"z1": -1.062,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-P-C3",
+"layer": "structure",
+"kind": "pad footing",
+"status": "by-engineer",
+"label": "Pad footing under ST-C3 (indicative)",
+"box": [
+4.92,
+-0.3,
+5.82,
+0.6
+],
+"z0": -1.362,
+"z1": -1.062,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-P-C4",
+"layer": "structure",
+"kind": "pad footing",
+"status": "by-engineer",
+"label": "Pad footing under ST-C4 (indicative)",
+"box": [
+8.99,
+-0.3,
+9.89,
+0.6
+],
+"z0": -1.362,
+"z1": -1.062,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TB-C1",
+"layer": "structure",
+"kind": "tie_beam",
+"status": "by-engineer",
+"label": "Tie Beam ST-TB-C1",
+"line": [
+[
+11.45,
+0.15
+],
+[
+11.45,
+2.55
+]
+],
+"z": -0.25,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TB-C2",
+"layer": "structure",
+"kind": "tie_beam",
+"status": "by-engineer",
+"label": "Tie Beam ST-TB-C2",
+"line": [
+[
+11.45,
+15.09
+],
+[
+11.45,
+12.69
+]
+],
+"z": -0.25,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TB-C3",
+"layer": "structure",
+"kind": "tie_beam",
+"status": "by-engineer",
+"label": "Tie Beam ST-TB-C3",
+"line": [
+[
+5.37,
+0.15
+],
+[
+5.41,
+2.55
+]
+],
+"z": -0.25,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-TB-C4",
+"layer": "structure",
+"kind": "tie_beam",
+"status": "by-engineer",
+"label": "Tie Beam ST-TB-C4",
+"line": [
+[
+9.44,
+0.15
+],
+[
+9.44,
+2.55
+]
+],
+"z": -0.25,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-E02",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-E02",
+"line": [
+[
+0.11,
+0.11
+],
+[
+3.99,
+0.11
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-E03",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-E03",
+"line": [
+[
+3.99,
+0.11
+],
+[
+3.99,
+2.55
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-E04",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-E04",
+"line": [
+[
+3.99,
+2.55
+],
+[
+11.49,
+2.55
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-E05",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-E05",
+"line": [
+[
+11.49,
+2.55
+],
+[
+11.49,
+12.69
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-E06",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-E06",
+"line": [
+[
+11.49,
+12.69
+],
+[
+7.95,
+12.69
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-E07",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-E07",
+"line": [
+[
+7.95,
+12.69
+],
+[
+7.95,
+15.13
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-E08",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-E08",
+"line": [
+[
+7.95,
+15.13
+],
+[
+0.11,
+15.13
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-E01",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-E01",
+"line": [
+[
+0.11,
+15.13
+],
+[
+0.11,
+0.11
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-S01L",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-S01",
+"line": [
+[
+5.41,
+2.55
+],
+[
+5.41,
+15.13
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-RB-S01U",
+"layer": "structure",
+"kind": "ring_beam",
+"status": "by-engineer",
+"label": "Ring Beam on WL-S01",
+"line": [
+[
+5.41,
+2.55
+],
+[
+5.41,
+15.13
+]
+],
+"z": 3.0,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BM-CL",
+"layer": "structure",
+"kind": "beam",
+"status": "by-engineer",
+"label": "Beam ST-BM-CL",
+"line": [
+[
+5.41,
+2.55
+],
+[
+5.41,
+10.62
+]
+],
+"z": 4.496,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BM-VER",
+"layer": "structure",
+"kind": "beam",
+"status": "by-engineer",
+"label": "Beam ST-BM-VER",
+"line": [
+[
+5.52,
+0.15
+],
+[
+11.45,
+0.15
+]
+],
+"z": 3.048,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BM-STEP",
+"layer": "structure",
+"kind": "beam",
+"status": "by-engineer",
+"label": "Beam ST-BM-STEP",
+"line": [
+[
+5.41,
+0.15
+],
+[
+5.41,
+2.55
+]
+],
+"z": 4.496,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BM-UF",
+"layer": "structure",
+"kind": "beam",
+"status": "by-engineer",
+"label": "Beam ST-BM-UF",
+"line": [
+[
+4.1,
+0.15
+],
+[
+5.41,
+0.15
+]
+],
+"z": 4.168,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BM-C1",
+"layer": "structure",
+"kind": "beam",
+"status": "by-engineer",
+"label": "Beam ST-BM-C1",
+"line": [
+[
+11.45,
+0.15
+],
+[
+11.45,
+2.55
+]
+],
+"z": 4.53,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BM-C2R",
+"layer": "structure",
+"kind": "beam",
+"status": "by-engineer",
+"label": "Beam ST-BM-C2R",
+"line": [
+[
+11.45,
+15.09
+],
+[
+11.45,
+12.69
+]
+],
+"z": 4.53,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BM-C2B",
+"layer": "structure",
+"kind": "beam",
+"status": "by-engineer",
+"label": "Beam ST-BM-C2B",
+"line": [
+[
+11.45,
+15.09
+],
+[
+7.95,
+15.09
+]
+],
+"z": 4.53,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I01",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I01",
+"line": [
+[
+3.99,
+2.55
+],
+[
+3.99,
+10.62
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I02",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I02",
+"line": [
+[
+0.11,
+4.08
+],
+[
+3.99,
+4.08
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I03",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I03",
+"line": [
+[
+0.11,
+6.68
+],
+[
+3.99,
+6.68
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I04",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I04",
+"line": [
+[
+0.11,
+10.62
+],
+[
+5.41,
+10.62
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I10",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I10",
+"line": [
+[
+5.41,
+10.62
+],
+[
+7.95,
+10.62
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I05",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I05",
+"line": [
+[
+7.95,
+10.62
+],
+[
+7.95,
+12.69
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I06",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I06",
+"line": [
+[
+5.41,
+12.5
+],
+[
+7.95,
+12.5
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I07",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I07",
+"line": [
+[
+9.8,
+6.82
+],
+[
+11.49,
+6.82
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I08",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I08",
+"line": [
+[
+9.8,
+6.82
+],
+[
+9.8,
+9.48
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "ST-BB-I09",
+"layer": "structure",
+"kind": "bond_beam",
+"status": "by-engineer",
+"label": "Bond Beam on WL-I09",
+"line": [
+[
+9.8,
+9.48
+],
+[
+11.49,
+9.48
+]
+],
+"z": 2.6,
+"z_display": true,
+"drawn": "S-101 / S-102: drawn as linework"
+},
+{
+"id": "EL-METER",
+"layer": "electrical",
+"kind": "meter",
+"status": "unresolved",
+"label": "Meter EL-METER",
+"at": [
+11.6,
+3.0
+],
+"z": 1.5,
+"z_display": true,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. meter and service BY THE UTILITY, premises earthing BY THE DESIGNER; right side wall, location to be agreed",
+"room": "XS-SIDE-R",
+"circuit": "SERVICE",
+"drawn": null
+},
+{
+"id": "EL-PANEL01",
+"layer": "electrical",
+"kind": "panel",
+"status": "proposed",
+"label": "Panel EL-PANEL01",
+"at": [
+10.48,
+6.66
+],
+"z": 1.5,
+"z_display": true,
+"note": "panel board on the living-room face of the laundry wall; working space BY DESIGNER (NFPA 70)",
+"room": "RM-LDK",
+"circuit": "MAIN",
+"drawn": "E-101: symbol NUI-E-PANEL-S"
+},
+{
+"id": "EL-FANLIGHT01",
+"layer": "lighting",
+"kind": "fan_light",
+"status": "proposed",
+"label": "Fan Light EL-FANLIGHT01",
+"at": [
+2.05,
+2.3
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-BED2",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-FAN-CEIL"
+},
+{
+"id": "EL-SWITCH01",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH01",
+"at": [
+3.88,
+3.825
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-BED2",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-OUTLET01",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET01",
+"at": [
+0.55,
+4.0
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-BED2",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET02",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET02",
+"at": [
+2.3,
+4.0
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-BED2",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET03",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET03",
+"at": [
+0.22,
+1.5
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-BED2",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET04",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET04",
+"at": [
+2.3,
+0.22
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-BED2",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-LIGHT01",
+"layer": "lighting",
+"kind": "light",
+"status": "proposed",
+"label": "Light EL-LIGHT01",
+"at": [
+0.85,
+4.55
+],
+"z": 2.693,
+"z_display": true,
+"room": "RM-BATH",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-LIGHT-CEIL"
+},
+{
+"id": "EL-EXHAUSTFAN01",
+"layer": "electrical",
+"kind": "exhaust_fan",
+"status": "proposed",
+"label": "Exhaust Fan EL-EXHAUSTFAN01",
+"at": [
+2.9,
+5.0
+],
+"z": 2.693,
+"z_display": true,
+"room": "RM-BATH",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-LIGHT-RECESSED"
+},
+{
+"id": "EL-SWITCH02",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH02",
+"at": [
+3.88,
+5.42
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-BATH",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-OUTLETGFCI01",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI01",
+"at": [
+3.88,
+6.25
+],
+"z": 1.05,
+"z_display": true,
+"room": "RM-BATH",
+"circuit": "W1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-FANLIGHT02",
+"layer": "lighting",
+"kind": "fan_light",
+"status": "proposed",
+"label": "Fan Light EL-FANLIGHT02",
+"at": [
+2.05,
+8.4
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-BED3",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-FAN-CEIL"
+},
+{
+"id": "EL-SWITCH03",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH03",
+"at": [
+3.88,
+8.74
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-BED3",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-OUTLET05",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET05",
+"at": [
+0.6,
+6.76
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-BED3",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET06",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET06",
+"at": [
+2.7,
+6.76
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-BED3",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET07",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET07",
+"at": [
+0.22,
+8.4
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-BED3",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET08",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET08",
+"at": [
+3.88,
+7.5
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-BED3",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-LIGHT02",
+"layer": "lighting",
+"kind": "light",
+"status": "proposed",
+"label": "Light EL-LIGHT02",
+"at": [
+4.7,
+5.45
+],
+"z": 4.118,
+"z_display": true,
+"room": "RM-HALL",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-LIGHT-CEIL"
+},
+{
+"id": "EL-LIGHT03",
+"layer": "lighting",
+"kind": "light",
+"status": "proposed",
+"label": "Light EL-LIGHT03",
+"at": [
+4.7,
+7.95
+],
+"z": 4.118,
+"z_display": true,
+"room": "RM-HALL",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-LIGHT-CEIL"
+},
+{
+"id": "EL-SWITCH04",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH04",
+"at": [
+5.3,
+5.2
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-HALL",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-SWITCH-3W"
+},
+{
+"id": "EL-SWITCH05",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH05",
+"at": [
+5.3,
+9.3
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-HALL",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-SWITCH-3W"
+},
+{
+"id": "EL-OUTLET09",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET09",
+"at": [
+5.3,
+7.0
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-HALL",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-FANLIGHT03",
+"layer": "lighting",
+"kind": "fan_light",
+"status": "proposed",
+"label": "Fan Light EL-FANLIGHT03",
+"at": [
+2.3,
+12.45
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-MBR",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-FAN-CEIL"
+},
+{
+"id": "EL-SWITCH06",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH06",
+"at": [
+3.76,
+10.73
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-MBR",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-OUTLET10",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET10",
+"at": [
+0.9,
+10.7
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-MBR",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET11",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET11",
+"at": [
+3.15,
+10.7
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-MBR",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET12",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET12",
+"at": [
+0.22,
+14.3
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-MBR",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET13",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET13",
+"at": [
+4.5,
+15.02
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-MBR",
+"circuit": "P1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-LIGHT04",
+"layer": "lighting",
+"kind": "light",
+"status": "proposed",
+"label": "Light EL-LIGHT04",
+"at": [
+5.87,
+11.3
+],
+"z": 2.693,
+"z_display": true,
+"room": "RM-WIC",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-LIGHT-CEIL"
+},
+{
+"id": "EL-SWITCH07",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH07",
+"at": [
+5.52,
+11.9
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-WIC",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-EXHAUSTFAN02",
+"layer": "electrical",
+"kind": "exhaust_fan",
+"status": "proposed",
+"label": "Exhaust Fan EL-EXHAUSTFAN02",
+"at": [
+7.075,
+13.5
+],
+"z": 2.693,
+"z_display": true,
+"room": "RM-ENS",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-LIGHT-RECESSED"
+},
+{
+"id": "EL-SWITCH08",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH08",
+"at": [
+5.52,
+13.0
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-ENS",
+"circuit": "L1",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-OUTLETGFCI02",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI02",
+"at": [
+7.58,
+12.58
+],
+"z": 1.05,
+"z_display": true,
+"room": "RM-ENS",
+"circuit": "W1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-FANLIGHT04",
+"layer": "lighting",
+"kind": "fan_light",
+"status": "proposed",
+"label": "Fan Light EL-FANLIGHT04",
+"at": [
+8.5,
+4.7
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-FAN-CEIL"
+},
+{
+"id": "EL-FANLIGHT05",
+"layer": "lighting",
+"kind": "fan_light",
+"status": "proposed",
+"label": "Fan Light EL-FANLIGHT05",
+"at": [
+9.3,
+10.9
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-FAN-CEIL"
+},
+{
+"id": "EL-LIGHT05",
+"layer": "lighting",
+"kind": "light",
+"status": "proposed",
+"label": "Light EL-LIGHT05",
+"at": [
+6.8,
+7.4
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-LIGHT-RECESSED"
+},
+{
+"id": "EL-LIGHT06",
+"layer": "lighting",
+"kind": "light",
+"status": "proposed",
+"label": "Light EL-LIGHT06",
+"at": [
+6.8,
+8.8
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-LIGHT-RECESSED"
+},
+{
+"id": "EL-LIGHT07",
+"layer": "lighting",
+"kind": "light",
+"status": "proposed",
+"label": "Light EL-LIGHT07",
+"at": [
+7.62,
+9.6
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-LIGHT-CEIL"
+},
+{
+"id": "EL-SWITCH09",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH09",
+"at": [
+5.52,
+3.75
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-SWITCH10",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH10",
+"at": [
+11.38,
+2.85
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-SWITCH11",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH11",
+"at": [
+5.78,
+2.66
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "X1",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-SWITCH12",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH12",
+"at": [
+11.1,
+12.58
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-OUTLETGFCI03",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI03",
+"at": [
+5.52,
+7.25
+],
+"z": 1.05,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "K1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLETGFCI04",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI04",
+"at": [
+5.52,
+8.0
+],
+"z": 1.05,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "K2",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLETDEDI01",
+"layer": "electrical",
+"kind": "outlet_dedicated",
+"status": "proposed",
+"label": "Outlet Dedicated EL-OUTLETDEDI01",
+"at": [
+5.52,
+7.625
+],
+"z": 0.6,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "K4",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLETGFCI05",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI05",
+"at": [
+5.52,
+9.35
+],
+"z": 1.05,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "K1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLETDEDI02",
+"layer": "electrical",
+"kind": "outlet_dedicated",
+"status": "proposed",
+"label": "Outlet Dedicated EL-OUTLETDEDI02",
+"at": [
+5.52,
+8.7
+],
+"z": 0.6,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "K5",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLETDEDI03",
+"layer": "electrical",
+"kind": "outlet_dedicated",
+"status": "proposed",
+"label": "Outlet Dedicated EL-OUTLETDEDI03",
+"at": [
+5.52,
+10.15
+],
+"z": 0.6,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "K3",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLETGFCI06",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI06",
+"at": [
+8.12,
+8.8
+],
+"z": 1.05,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "K2",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET14",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET14",
+"at": [
+5.52,
+3.3
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "P2",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET15",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET15",
+"at": [
+5.52,
+6.06
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "P2",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET16",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET16",
+"at": [
+11.38,
+6.2
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "P2",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET17",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET17",
+"at": [
+11.38,
+11.9
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "P2",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLET18",
+"layer": "electrical",
+"kind": "outlet",
+"status": "proposed",
+"label": "Outlet EL-OUTLET18",
+"at": [
+8.06,
+11.1
+],
+"z": 0.3,
+"z_display": true,
+"room": "RM-LDK",
+"circuit": "P2",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-LIGHT08",
+"layer": "lighting",
+"kind": "light",
+"status": "proposed",
+"label": "Light EL-LIGHT08",
+"at": [
+10.3,
+9.0
+],
+"z": 2.693,
+"z_display": true,
+"room": "RM-LDY",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-LIGHT-CEIL"
+},
+{
+"id": "EL-SWITCH13",
+"layer": "electrical",
+"kind": "switch",
+"status": "proposed",
+"label": "Switch EL-SWITCH13",
+"at": [
+11.06,
+9.56
+],
+"z": 1.2,
+"z_display": true,
+"room": "RM-LDY",
+"circuit": "L2",
+"drawn": "E-101: symbol NUI-E-SWITCH"
+},
+{
+"id": "EL-OUTLETGFCI07",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI07",
+"at": [
+10.63,
+6.9
+],
+"z": 1.05,
+"z_display": true,
+"room": "RM-LDY",
+"circuit": "LD1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLETDEDI04",
+"layer": "electrical",
+"kind": "outlet_dedicated",
+"status": "proposed",
+"label": "Outlet Dedicated EL-OUTLETDEDI04",
+"at": [
+11.2,
+6.9
+],
+"z": 0.6,
+"z_display": true,
+"room": "RM-LDY",
+"circuit": "LD2",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-OUTLETDEDI05",
+"layer": "electrical",
+"kind": "outlet_dedicated",
+"status": "proposed",
+"label": "Outlet Dedicated EL-OUTLETDEDI05",
+"at": [
+11.38,
+9.05
+],
+"z": 0.6,
+"z_display": true,
+"room": "RM-LDY",
+"circuit": "WH1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-LIGHTEXTER01",
+"layer": "lighting",
+"kind": "light_exterior",
+"status": "proposed",
+"label": "Light Exterior EL-LIGHTEXTER01",
+"at": [
+5.77,
+2.44
+],
+"z": 2.7,
+"z_display": true,
+"room": "XS-VER",
+"circuit": "X1",
+"drawn": "E-101: symbol NUI-E-LIGHT-WALL"
+},
+{
+"id": "EL-LIGHTEXTER02",
+"layer": "lighting",
+"kind": "light_exterior",
+"status": "proposed",
+"label": "Light Exterior EL-LIGHTEXTER02",
+"at": [
+11.26,
+2.44
+],
+"z": 2.7,
+"z_display": true,
+"room": "XS-VER",
+"circuit": "X1",
+"drawn": "E-101: symbol NUI-E-LIGHT-WALL"
+},
+{
+"id": "EL-OUTLETGFCI08",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI08",
+"at": [
+4.1,
+1.3
+],
+"z": 1.05,
+"z_display": true,
+"room": "XS-VER",
+"circuit": "X1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-LIGHTEXTER03",
+"layer": "lighting",
+"kind": "light_exterior",
+"status": "proposed",
+"label": "Light Exterior EL-LIGHTEXTER03",
+"at": [
+6.9,
+12.8
+],
+"z": 2.7,
+"z_display": true,
+"room": "XS-TER",
+"circuit": "X1",
+"drawn": "E-101: symbol NUI-E-LIGHT-WALL"
+},
+{
+"id": "EL-OUTLETGFCI09",
+"layer": "electrical",
+"kind": "outlet_gfci",
+"status": "proposed",
+"label": "Outlet Gfci EL-OUTLETGFCI09",
+"at": [
+8.06,
+14.6
+],
+"z": 1.05,
+"z_display": true,
+"room": "XS-TER",
+"circuit": "X1",
+"drawn": "E-101: symbol NUI-E-OUTLET"
+},
+{
+"id": "EL-SA01",
+"layer": "electrical",
+"kind": "smoke_alarm",
+"status": "proposed",
+"label": "Smoke Alarm EL-SA01",
+"at": [
+2.9,
+0.9
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-BED2",
+"circuit": "SA1",
+"drawn": "E-101: symbol NUI-E-SMOKE"
+},
+{
+"id": "EL-SA02",
+"layer": "electrical",
+"kind": "smoke_alarm",
+"status": "proposed",
+"label": "Smoke Alarm EL-SA02",
+"at": [
+3.3,
+7.1
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-BED3",
+"circuit": "SA1",
+"drawn": "E-101: symbol NUI-E-SMOKE"
+},
+{
+"id": "EL-SA03",
+"layer": "electrical",
+"kind": "smoke_alarm",
+"status": "proposed",
+"label": "Smoke Alarm EL-SA03",
+"at": [
+3.9,
+12.5
+],
+"z": 2.998,
+"z_display": true,
+"room": "RM-MBR",
+"circuit": "SA1",
+"drawn": "E-101: symbol NUI-E-SMOKE"
+},
+{
+"id": "EL-SA04",
+"layer": "electrical",
+"kind": "smoke_alarm",
+"status": "proposed",
+"label": "Smoke Alarm EL-SA04",
+"at": [
+4.7,
+3.2
+],
+"z": 4.118,
+"z_display": true,
+"room": "RM-HALL",
+"circuit": "SA1",
+"drawn": "E-101: symbol NUI-E-SMOKE"
+},
+{
+"id": "EL-SA05",
+"layer": "electrical",
+"kind": "smoke_alarm",
+"status": "proposed",
+"label": "Smoke Alarm EL-SA05",
+"at": [
+4.45,
+6.65
+],
+"z": 4.118,
+"z_display": true,
+"room": "RM-HALL",
+"circuit": "SA1",
+"drawn": "E-101: symbol NUI-E-SMOKE"
+},
+{
+"id": "EL-SA06",
+"layer": "electrical",
+"kind": "smoke_alarm",
+"status": "proposed",
+"label": "Smoke Alarm EL-SA06",
+"at": [
+4.2,
+10.41
+],
+"z": 4.118,
+"z_display": true,
+"room": "RM-HALL",
+"circuit": "SA1",
+"drawn": "E-101: symbol NUI-E-SMOKE"
+},
+{
+"id": "EL-DISC-AC1",
+"layer": "electrical",
+"kind": "disconnect",
+"status": "proposed",
+"label": "Disconnect EL-DISC-AC1",
+"at": [
+0.0,
+2.9
+],
+"z": 1.4,
+"z_display": true,
+"note": "weatherproof disconnecting means within sight of the outdoor unit, about 1 200 above grade; type and rating BY DESIGNER (NFPA 70)",
+"room": "XS-SIDE-L",
+"circuit": "AC1",
+"drawn": "E-101: symbol NUI-E-DISCONNECT"
+},
+{
+"id": "EL-DISC-AC2",
+"layer": "electrical",
+"kind": "disconnect",
+"status": "proposed",
+"label": "Disconnect EL-DISC-AC2",
+"at": [
+0.0,
+5.65
+],
+"z": 1.4,
+"z_display": true,
+"note": "weatherproof disconnecting means within sight of the outdoor unit, about 1 200 above grade; type and rating BY DESIGNER (NFPA 70)",
+"room": "XS-SIDE-L",
+"circuit": "AC2",
+"drawn": "E-101: symbol NUI-E-DISCONNECT"
+},
+{
+"id": "EL-DISC-AC3",
+"layer": "electrical",
+"kind": "disconnect",
+"status": "proposed",
+"label": "Disconnect EL-DISC-AC3",
+"at": [
+0.0,
+13.8
+],
+"z": 1.4,
+"z_display": true,
+"note": "weatherproof disconnecting means within sight of the outdoor unit, about 1 200 above grade; type and rating BY DESIGNER (NFPA 70)",
+"room": "XS-SIDE-L",
+"circuit": "AC3",
+"drawn": "E-101: symbol NUI-E-DISCONNECT"
+},
+{
+"id": "EL-DISC-AC4",
+"layer": "electrical",
+"kind": "disconnect",
+"status": "proposed",
+"label": "Disconnect EL-DISC-AC4",
+"at": [
+11.6,
+8.55
+],
+"z": 1.4,
+"z_display": true,
+"note": "weatherproof disconnecting means within sight of the outdoor unit, about 1 200 above grade; type and rating BY DESIGNER (NFPA 70)",
+"room": "XS-SIDE-R",
+"circuit": "AC4",
+"drawn": "E-101: symbol NUI-E-DISCONNECT"
+},
+{
+"id": "EL-DISC-AC5",
+"layer": "electrical",
+"kind": "disconnect",
+"status": "proposed",
+"label": "Disconnect EL-DISC-AC5",
+"at": [
+11.6,
+12.4
+],
+"z": 1.4,
+"z_display": true,
+"note": "weatherproof disconnecting means within sight of the outdoor unit, about 1 200 above grade; type and rating BY DESIGNER (NFPA 70)",
+"room": "XS-SIDE-R",
+"circuit": "AC5",
+"drawn": "E-101: symbol NUI-E-DISCONNECT"
+},
+{
+"id": "ME-IDU-AC1",
+"layer": "ac",
+"kind": "indoor unit",
+"status": "proposed",
+"label": "AC-1 indoor unit, 18000 BTU/h (preliminary)",
+"box": [
+0.22,
+2.6,
+0.45,
+3.6
+],
+"z0": 2.25,
+"z1": 2.55,
+"note": "serves ['RM-BED2']; size 1000 x 230 TYPICAL for the nominal capacity (confirm with the selected model)",
+"room": "RM-BED2",
+"circuit": "AC1",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-ODU-AC1",
+"layer": "ac",
+"kind": "outdoor unit",
+"status": "proposed",
+"label": "ME-ODU-AC1 outdoor unit",
+"box": [
+-0.53,
+3.025,
+-0.2,
+3.875
+],
+"z0": -0.662,
+"z1": -0.012,
+"z_display": true,
+"room": "XS-SIDE-L",
+"circuit": "AC1",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-RL-AC1",
+"layer": "ac",
+"kind": "refrigerant_route",
+"status": "proposed",
+"label": "refrigerant route",
+"line": [
+[
+0.335,
+3.45
+],
+[
+0.0,
+3.45
+],
+[
+-0.06,
+3.45
+],
+[
+-0.2,
+3.45
+]
+],
+"z": 2.3,
+"z_display": true,
+"circuit": "AC1",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-CD-AC1",
+"layer": "ac",
+"kind": "condensate_route",
+"status": "proposed",
+"label": "condensate route",
+"line": [
+[
+0.0,
+3.45
+],
+[
+-0.1,
+3.45
+],
+[
+-0.1,
+4.125
+],
+[
+-1.53,
+4.125
+],
+[
+-1.53,
+3.45
+]
+],
+"z": -0.712,
+"z_display": true,
+"circuit": "AC1",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-IDU-AC2",
+"layer": "ac",
+"kind": "indoor unit",
+"status": "proposed",
+"label": "AC-2 indoor unit, 12000 BTU/h (preliminary)",
+"box": [
+0.22,
+7.475,
+0.44,
+8.325
+],
+"z0": 2.45,
+"z1": 2.75,
+"note": "serves ['RM-BED3']; size 850 x 220 TYPICAL for the nominal capacity (confirm with the selected model)",
+"room": "RM-BED3",
+"circuit": "AC2",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-ODU-AC2",
+"layer": "ac",
+"kind": "outdoor unit",
+"status": "proposed",
+"label": "ME-ODU-AC2 outdoor unit",
+"box": [
+-0.5,
+5.88,
+-0.2,
+6.68
+],
+"z0": -0.662,
+"z1": -0.012,
+"z_display": true,
+"room": "XS-SIDE-L",
+"circuit": "AC2",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-RL-AC2",
+"layer": "ac",
+"kind": "refrigerant_route",
+"status": "proposed",
+"label": "refrigerant route",
+"line": [
+[
+0.33,
+7.6
+],
+[
+0.0,
+7.6
+],
+[
+-0.06,
+7.6
+],
+[
+-0.06,
+6.28
+],
+[
+-0.2,
+6.28
+]
+],
+"z": 2.3,
+"z_display": true,
+"circuit": "AC2",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-CD-AC2",
+"layer": "ac",
+"kind": "condensate_route",
+"status": "proposed",
+"label": "condensate route",
+"line": [
+[
+0.0,
+7.6
+],
+[
+-0.1,
+7.6
+],
+[
+-0.1,
+5.63
+],
+[
+-1.5,
+5.63
+],
+[
+-1.5,
+6.28
+]
+],
+"z": -0.712,
+"z_display": true,
+"circuit": "AC2",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-IDU-AC3",
+"layer": "ac",
+"kind": "indoor unit",
+"status": "proposed",
+"label": "AC-3 indoor unit, 18000 BTU/h (preliminary)",
+"box": [
+0.22,
+13.65,
+0.45,
+14.65
+],
+"z0": 2.25,
+"z1": 2.55,
+"note": "serves ['RM-MBR']; size 1000 x 230 TYPICAL for the nominal capacity (confirm with the selected model)",
+"room": "RM-MBR",
+"circuit": "AC3",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-ODU-AC3",
+"layer": "ac",
+"kind": "outdoor unit",
+"status": "proposed",
+"label": "ME-ODU-AC3 outdoor unit",
+"box": [
+-0.53,
+14.025,
+-0.2,
+14.875
+],
+"z0": -0.662,
+"z1": -0.012,
+"z_display": true,
+"room": "XS-SIDE-L",
+"circuit": "AC3",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-RL-AC3",
+"layer": "ac",
+"kind": "refrigerant_route",
+"status": "proposed",
+"label": "refrigerant route",
+"line": [
+[
+0.335,
+14.6
+],
+[
+0.0,
+14.6
+],
+[
+-0.06,
+14.6
+],
+[
+-0.06,
+14.45
+],
+[
+-0.2,
+14.45
+]
+],
+"z": 2.3,
+"z_display": true,
+"circuit": "AC3",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-CD-AC3",
+"layer": "ac",
+"kind": "condensate_route",
+"status": "proposed",
+"label": "condensate route",
+"line": [
+[
+0.0,
+14.6
+],
+[
+-0.1,
+14.6
+],
+[
+-0.1,
+13.775
+],
+[
+-1.53,
+13.775
+],
+[
+-1.53,
+14.45
+]
+],
+"z": -0.712,
+"z_display": true,
+"circuit": "AC3",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-IDU-AC4",
+"layer": "ac",
+"kind": "indoor unit",
+"status": "proposed",
+"label": "AC-4 indoor unit, 24000 BTU/h (preliminary)",
+"box": [
+11.14,
+5.45,
+11.38,
+6.55
+],
+"z0": 2.4,
+"z1": 2.7,
+"note": "serves ['RM-LDK', 'RM-HALL']; size 1100 x 240 TYPICAL for the nominal capacity (confirm with the selected model)",
+"room": "RM-LDK",
+"circuit": "AC4",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-ODU-AC4",
+"layer": "ac",
+"kind": "outdoor unit",
+"status": "proposed",
+"label": "ME-ODU-AC4 outdoor unit",
+"box": [
+11.8,
+8.8,
+12.15,
+9.75
+],
+"z0": -0.662,
+"z1": -0.012,
+"z_display": true,
+"room": "XS-SIDE-R",
+"circuit": "AC4",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-RL-AC4",
+"layer": "ac",
+"kind": "refrigerant_route",
+"status": "proposed",
+"label": "refrigerant route",
+"line": [
+[
+11.26,
+6.45
+],
+[
+11.6,
+6.45
+],
+[
+11.66,
+6.45
+],
+[
+11.66,
+9.275
+],
+[
+11.8,
+9.275
+]
+],
+"z": 2.3,
+"z_display": true,
+"circuit": "AC4",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-CD-AC4",
+"layer": "ac",
+"kind": "condensate_route",
+"status": "proposed",
+"label": "condensate route",
+"line": [
+[
+11.6,
+6.45
+],
+[
+11.7,
+6.45
+],
+[
+11.7,
+10.0
+],
+[
+13.15,
+10.0
+],
+[
+13.15,
+9.275
+]
+],
+"z": -0.712,
+"z_display": true,
+"circuit": "AC4",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-IDU-AC5",
+"layer": "ac",
+"kind": "indoor unit",
+"status": "proposed",
+"label": "AC-5 indoor unit, 24000 BTU/h (preliminary)",
+"box": [
+11.14,
+10.3,
+11.38,
+11.4
+],
+"z0": 2.6,
+"z1": 2.9,
+"note": "serves ['RM-LDK', 'RM-HALL']; size 1100 x 240 TYPICAL for the nominal capacity (confirm with the selected model)",
+"room": "RM-LDK",
+"circuit": "AC5",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-ODU-AC5",
+"layer": "ac",
+"kind": "outdoor unit",
+"status": "proposed",
+"label": "ME-ODU-AC5 outdoor unit",
+"box": [
+11.8,
+11.275,
+12.15,
+12.225
+],
+"z0": -0.662,
+"z1": -0.012,
+"z_display": true,
+"room": "XS-SIDE-R",
+"circuit": "AC5",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-RL-AC5",
+"layer": "ac",
+"kind": "refrigerant_route",
+"status": "proposed",
+"label": "refrigerant route",
+"line": [
+[
+11.26,
+11.35
+],
+[
+11.26,
+11.75
+],
+[
+11.6,
+11.75
+],
+[
+11.66,
+11.75
+],
+[
+11.8,
+11.75
+]
+],
+"z": 2.3,
+"z_display": true,
+"circuit": "AC5",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "ME-CD-AC5",
+"layer": "ac",
+"kind": "condensate_route",
+"status": "proposed",
+"label": "condensate route",
+"line": [
+[
+11.6,
+11.75
+],
+[
+11.7,
+11.75
+],
+[
+11.7,
+12.475
+],
+[
+13.15,
+12.475
+],
+[
+13.15,
+11.75
+]
+],
+"z": -0.712,
+"z_display": true,
+"circuit": "AC5",
+"drawn": "M-101: drawn as linework"
+},
+{
+"id": "PL-FX-EVAN1",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-EVAN1 (hot + cold)",
+"at": [
+6.72,
+13.03
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-EVAN2",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-EVAN2 (hot + cold)",
+"at": [
+7.32,
+13.03
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-EWC",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-EWC (cold)",
+"at": [
+7.13,
+15.02
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-ESHW",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-ESHW (hot + cold)",
+"at": [
+5.52,
+14.12
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-BSHW",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-BSHW (hot + cold)",
+"at": [
+0.22,
+5.7
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-BWC",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-BWC (cold)",
+"at": [
+1.9,
+5.9
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-BVAN1",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-BVAN1 (hot + cold)",
+"at": [
+2.3,
+6.15
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-BVAN2",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-BVAN2 (hot + cold)",
+"at": [
+2.9,
+6.15
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-LWSH",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-LWSH (hot + cold)",
+"at": [
+10.63,
+7.71
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-KDW",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-KDW (hot + cold)",
+"at": [
+6.12,
+7.2
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-KFRG",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-KFRG (cold)",
+"at": [
+6.27,
+9.64
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FX-KSNK",
+"layer": "water",
+"kind": "fixture connection",
+"status": "proposed",
+"label": "Supply to FX-KSNK (hot + cold)",
+"at": [
+7.92,
+8.04
+],
+"z": 0.5,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-S1",
+"layer": "drainage",
+"kind": "stack",
+"status": "proposed",
+"label": "Stack",
+"at": [
+3.72,
+6.46
+],
+"z": 1.5,
+"z_display": true,
+"drawn": "P-101 / P-001: symbol NUI-P-STACK"
+},
+{
+"id": "PL-S2",
+"layer": "drainage",
+"kind": "stack",
+"status": "proposed",
+"label": "Stack",
+"at": [
+7.69,
+14.87
+],
+"z": 1.5,
+"z_display": true,
+"drawn": "P-101 / P-001: symbol NUI-P-STACK"
+},
+{
+"id": "PL-S3",
+"layer": "drainage",
+"kind": "stack",
+"status": "proposed",
+"label": "Stack",
+"at": [
+9.99,
+8.15
+],
+"z": 1.5,
+"z_display": true,
+"drawn": "P-101 / P-001: symbol NUI-P-STACK"
+},
+{
+"id": "PL-BD1",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: BATH (STACK S1)",
+"line": [
+[
+3.72,
+6.46
+],
+[
+3.72,
+-2.34
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-BD2",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: ENSUITE, KITCHEN, LAUNDRY",
+"line": [
+[
+7.69,
+14.87
+],
+[
+7.69,
+7.09
+],
+[
+12.45,
+7.09
+],
+[
+12.45,
+-1.7
+],
+[
+11.7,
+-1.7
+],
+[
+11.7,
+-2.34
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-B1",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: BATH WC, VANITIES",
+"line": [
+[
+1.9,
+6.4
+],
+[
+3.72,
+6.4
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-B2",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: BATH SHOWER",
+"line": [
+[
+0.82,
+6.15
+],
+[
+3.72,
+6.15
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-B3",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: ENSUITE VANITIES",
+"line": [
+[
+6.12,
+12.8
+],
+[
+7.69,
+12.8
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-B4",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: ENSUITE SHOWER",
+"line": [
+[
+6.12,
+14.57
+],
+[
+7.69,
+14.57
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-B5",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: KITCHEN SINK (ISLAND)",
+"line": [
+[
+7.92,
+8.15
+],
+[
+7.69,
+8.15
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-B6",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: DISHWASHER",
+"line": [
+[
+5.82,
+7.5
+],
+[
+7.69,
+7.5
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-B7",
+"layer": "drainage",
+"kind": "drain",
+"status": "proposed",
+"label": "Drain: WASHER, FLOOR DRAIN (STACK S3)",
+"line": [
+[
+9.99,
+8.15
+],
+[
+9.99,
+7.09
+]
+],
+"z": -1.162,
+"z_display": true,
+"note": "indicative route under the slab; sleeves where it crosses a footing (computed); fall and inverts BY ENGINEER",
+"drawn": "P-101 / P-001: drawn as linework"
+},
+{
+"id": "PL-ISLAND-VENT",
+"layer": "drainage",
+"kind": "vent",
+"status": "proposed",
+"label": "Vent",
+"at": [
+7.92,
+8.15
+],
+"z": 1.5,
+"z_display": true,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. island sink: loop vent, or an air admittance valve where the authority allows, BY ENGINEER; rise point not shown",
+"drawn": null
+},
+{
+"id": "PL-CO-S1",
+"layer": "drainage",
+"kind": "cleanout",
+"status": "proposed",
+"label": "Cleanout",
+"at": [
+3.72,
+6.46
+],
+"z": 0.02,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-CO-S2",
+"layer": "drainage",
+"kind": "cleanout",
+"status": "proposed",
+"label": "Cleanout",
+"at": [
+7.69,
+14.87
+],
+"z": 0.02,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-CO-S3",
+"layer": "drainage",
+"kind": "cleanout",
+"status": "proposed",
+"label": "Cleanout",
+"at": [
+9.99,
+8.15
+],
+"z": 0.02,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-CO-BD1-X",
+"layer": "drainage",
+"kind": "cleanout",
+"status": "proposed",
+"label": "Cleanout",
+"at": [
+3.72,
+-0.3
+],
+"z": 0.02,
+"z_display": true,
+"drawn": "P-101 / P-001: symbol NUI-P-CLEANOUT"
+},
+{
+"id": "PL-CO-BD2-1",
+"layer": "drainage",
+"kind": "cleanout",
+"status": "proposed",
+"label": "Cleanout",
+"at": [
+7.69,
+7.09
+],
+"z": 0.02,
+"z_display": true,
+"drawn": "P-101 / P-001: symbol NUI-P-CLEANOUT"
+},
+{
+"id": "PL-CO-BD2-2",
+"layer": "drainage",
+"kind": "cleanout",
+"status": "proposed",
+"label": "Cleanout",
+"at": [
+12.45,
+7.09
+],
+"z": 0.02,
+"z_display": true,
+"drawn": "P-101 / P-001: symbol NUI-P-CLEANOUT"
+},
+{
+"id": "PL-CO-BD2-3",
+"layer": "drainage",
+"kind": "cleanout",
+"status": "proposed",
+"label": "Cleanout",
+"at": [
+12.45,
+-1.7
+],
+"z": 0.02,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-CO-BD2-4",
+"layer": "drainage",
+"kind": "cleanout",
+"status": "proposed",
+"label": "Cleanout",
+"at": [
+11.7,
+-1.7
+],
+"z": 0.02,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-FD1",
+"layer": "drainage",
+"kind": "floor_drain",
+"status": "proposed",
+"label": "Floor Drain",
+"at": [
+10.25,
+8.87
+],
+"z": 0.02,
+"z_display": true,
+"note": "trap primer / seal BY PLUMBER",
+"drawn": "P-101 / P-001: symbol NUI-P-FLOOR-DRAIN"
+},
+{
+"id": "PL-WS",
+"layer": "water",
+"kind": "water service",
+"status": "unresolved",
+"label": "Water service (route unresolved)",
+"line": [
+[
+13.8,
+-8.524
+],
+[
+13.8,
+8.1
+],
+[
+11.49,
+8.1
+]
+],
+"z": -1.062,
+"z_display": true,
+"note": "meter and connection by the water utility; route kept in the right side strip, clear of both wastewater reserves",
+"drawn": "P-101: drawn as linework"
+},
+{
+"id": "PL-SOV",
+"layer": "water",
+"kind": "shutoff",
+"status": "proposed",
+"label": "Shutoff",
+"at": [
+11.38,
+8.1
+],
+"z": 0.6,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-WH",
+"layer": "water",
+"kind": "water_heater",
+"status": "unresolved",
+"label": "Water Heater",
+"at": [
+11.205,
+8.7
+],
+"z": 1.5,
+"z_display": true,
+"note": "PROVISIONAL wall-hung arrangement: envelope, underside, fixings and service clearances BY SUPPLIER; relief valve discharge and flue (if gas) through the exterior wall BY ENGINEER / PLUMBER; a solar or large storage heate",
+"drawn": "P-101: symbol NUI-WATER-HEATER-WALL"
+},
+{
+"id": "PL-MAN",
+"layer": "water",
+"kind": "manifold",
+"status": "proposed",
+"label": "Manifold",
+"at": [
+11.32,
+7.88
+],
+"z": 0.6,
+"z_display": true,
+"drawn": null,
+"note": "Not drawn as a symbol on the issued sheets: listed in the design specification only. "
+},
+{
+"id": "PL-HB1",
+"layer": "water",
+"kind": "hose_bib",
+"status": "proposed",
+"label": "Hose Bib",
+"at": [
+0.35,
+0.0
+],
+"z": 0.6,
+"z_display": true,
+"note": "vacuum breaker BY PLUMBER",
+"drawn": "P-101: symbol NUI-P-HOSE-BIB"
+},
+{
+"id": "PL-HB2",
+"layer": "water",
+"kind": "hose_bib",
+"status": "proposed",
+"label": "Hose Bib",
+"at": [
+0.0,
+5.0
+],
+"z": 0.6,
+"z_display": true,
+"note": "vacuum breaker BY PLUMBER",
+"drawn": "P-101: symbol NUI-P-HOSE-BIB"
+},
+{
+"id": "PL-HB3",
+"layer": "water",
+"kind": "hose_bib",
+"status": "proposed",
+"label": "Hose Bib",
+"at": [
+11.6,
+14.0
+],
+"z": 0.6,
+"z_display": true,
+"note": "vacuum breaker BY PLUMBER",
+"drawn": "P-101: symbol NUI-P-HOSE-BIB"
+},
+{
+"id": "DG-DP-LF",
+"layer": "drainage",
+"kind": "downpipe",
+"status": "proposed",
+"label": "Downpipe front-left corner",
+"at": [
+-0.08,
+-0.08
+],
+"z": 1.2,
+"z_display": true,
+"note": "downpipe size, rainhead and spitter BY ENGINEER from the design rainfall (BBC 1611.1)",
+"drawn": "roof plan / P-001: circle on C-STRM"
+},
+{
+"id": "DG-DP-LR",
+"layer": "drainage",
+"kind": "downpipe",
+"status": "proposed",
+"label": "Downpipe rear-left corner",
+"at": [
+-0.08,
+15.32
+],
+"z": 1.2,
+"z_display": true,
+"note": "downpipe size, rainhead and spitter BY ENGINEER from the design rainfall (BBC 1611.1)",
+"drawn": "roof plan / P-001: circle on C-STRM"
+},
+{
+"id": "DG-DP-SR",
+"layer": "drainage",
+"kind": "downpipe",
+"status": "proposed",
+"label": "Downpipe rear wall, at spine",
+"at": [
+5.52,
+15.32
+],
+"z": 1.2,
+"z_display": true,
+"note": "downpipe size, rainhead and spitter BY ENGINEER from the design rainfall (BBC 1611.1)",
+"drawn": "roof plan / P-001: circle on C-STRM"
+},
+{
+"id": "DG-DP-SF",
+"layer": "drainage",
+"kind": "downpipe",
+"status": "unresolved",
+"label": "Downpipe c3 front face (provisional)",
+"at": [
+5.41,
+-0.08
+],
+"z": 1.2,
+"z_display": true,
+"note": "downpipe size, rainhead and spitter BY ENGINEER from the design rainfall (BBC 1611.1)",
+"drawn": "roof plan / P-001: circle on C-STRM"
+}
+],
+"drawings_check": "Point items matched to symbols in the issued review-package DXF (03, read only) within 0.35 m; unmatched items are labelled spec only."
+}

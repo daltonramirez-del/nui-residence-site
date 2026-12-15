@@ -1,0 +1,233 @@
+{
+ "version": 1,
+ "generated": "2026-12-16 02:09",
+ "source_blend": "NUI_LIGHTMAPPED.blend",
+ "uv": {
+  "name": "UVLightmap",
+  "gltf_attribute": "TEXCOORD_1",
+  "three_channel": 1,
+  "flipY": false
+ },
+ "sets": [
+  "day",
+  "evening"
+ ],
+ "encoding": {
+  "colorSpace": "srgb",
+  "scale": {
+   "day": 3.35,
+   "evening": 12.05
+  },
+  "scale_is_per_set": true,
+  "decode": "irradiance_linear = sRGB_EOTF(texel) * scale[set] (load with texture.colorSpace = SRGBColorSpace)",
+  "stored": "sRGB_OETF(clamp(irradiance_linear / scale[set], 0, 1)), 8-bit RGB WebP quality 85",
+  "quantity": "Cycles diffuse irradiance (DIFFUSE bake, DIRECT+INDIRECT, colour off): a white diffuse surface shows this value",
+  "three_hint": "lightMapIntensity = scale[set] * PI * atmosphereFactor (three.js r155+ multiplies lightmap irradiance by albedo/PI); blend as mix(day*scale.day, evening*scale.evening, t)"
+ },
+ "content": {
+  "day": "midday: everything except the direct sun = sky light (direct, with its occlusion) + all bounce light of sky and sun (midday sun direction); add the real-time sun on top",
+  "evening": "evening preset: dusk sky (sun -3 deg, strength 0.9), all room lights, deck and garden lights on; direct + bounce",
+  "ao": "not multiplied separately: sky occlusion is already in the day bake"
+ },
+ "atlases": [
+  {
+   "id": "ext",
+   "size": 2048,
+   "files": {
+    "day": "day_ext.webp",
+    "evening": "evening_ext.webp"
+   },
+   "bytes": {
+    "day": 70790,
+    "evening": 66866
+   },
+   "objects": 19,
+   "texels_per_m": 77.8
+  },
+  {
+   "id": "int",
+   "size": 2048,
+   "files": {
+    "day": "day_int.webp",
+    "evening": "evening_int.webp"
+   },
+   "bytes": {
+    "day": 37880,
+    "evening": 67068
+   },
+   "objects": 20,
+   "texels_per_m": 75.5
+  },
+  {
+   "id": "base",
+   "size": 2048,
+   "files": {
+    "day": "day_base.webp",
+    "evening": "evening_base.webp"
+   },
+   "bytes": {
+    "day": 59268,
+    "evening": 51346
+   },
+   "objects": 30,
+   "texels_per_m": 65.5
+  }
+ ],
+ "meshes": {
+  "WL-E02": 0,
+  "WL-E03": 0,
+  "WL-E04": 0,
+  "WL-E05": 0,
+  "WL-E06": 0,
+  "WL-E07": 0,
+  "WL-E08": 0,
+  "WL-E01": 0,
+  "ST-C1": 0,
+  "ST-C2": 0,
+  "ST-C3": 0,
+  "ST-C4": 0,
+  "ST-BM-CL": 0,
+  "ST-BM-VER": 0,
+  "ST-BM-STEP": 0,
+  "ST-BM-UF": 0,
+  "ST-BM-C1": 0,
+  "ST-BM-C2R": 0,
+  "ST-BM-C2B": 0,
+  "WL-S01": 1,
+  "WL-I01": 1,
+  "WL-I02": 1,
+  "WL-I03": 1,
+  "WL-I04": 1,
+  "WL-I10": 1,
+  "WL-I05": 1,
+  "WL-I06": 1,
+  "WL-I07": 1,
+  "WL-I08": 1,
+  "WL-I09": 1,
+  "CEILING-RM-BED2": 1,
+  "CEILING-RM-BATH": 1,
+  "CEILING-RM-BED3": 1,
+  "CEILING-RM-MBR": 1,
+  "CEILING-RM-HALL": 1,
+  "CEILING-RM-WIC": 1,
+  "CEILING-RM-ENS": 1,
+  "CEILING-RM-LDK": 1,
+  "CEILING-RM-LDY": 1,
+  "FLOOR-RM-BED2": 2,
+  "FLOOR-RM-BATH": 2,
+  "FLOOR-RM-BED3": 2,
+  "FLOOR-RM-MBR": 2,
+  "FLOOR-RM-HALL": 2,
+  "FLOOR-RM-WIC": 2,
+  "FLOOR-RM-ENS": 2,
+  "FLOOR-RM-LDK": 2,
+  "FLOOR-RM-LDY": 2,
+  "DECK-XS-VER": 2,
+  "DECK-XS-TER": 2,
+  "SP-FRONT-T1": 2,
+  "SP-FRONT-T2": 2,
+  "SP-FRONT-T3": 2,
+  "SP-TERRACE-T1": 2,
+  "SP-TERRACE-T2": 2,
+  "SP-TERRACE-T3": 2,
+  "LD-FRONT": 2,
+  "LD-TERRACE": 2,
+  "PLINTH-HOUSE": 2,
+  "PLINTH-XS-VER": 2,
+  "PLINTH-XS-TER": 2,
+  "MASS-SP-FRONT-T1": 2,
+  "MASS-SP-FRONT-T2": 2,
+  "MASS-SP-FRONT-T3": 2,
+  "MASS-SP-TERRACE-T1": 2,
+  "MASS-SP-TERRACE-T2": 2,
+  "MASS-SP-TERRACE-T3": 2,
+  "ROOF-F-BED": 2,
+  "ROOF-F-LIV": 2
+ },
+ "bytes_total": 353218,
+ "bake": {
+  "engine": "Cycles (Metal GPU)",
+  "samples": 256,
+  "denoise": "OpenImageDenoise (compositor, HDR, normal guide)",
+  "island_margin_px": 4,
+  "bake_margin_px": 8,
+  "margin_type": "EXTEND",
+  "metallic_baked_as_dielectric": true,
+  "lights": {
+   "day": {
+    "sky": "midday preset: sun elevation 62 deg, azimuth 160 deg, sky strength 0.45, sky sun disc off",
+    "sun_lamp": "4.2, midday direction; only its bounce is baked (direct sun excluded)",
+    "room_lights": "off",
+    "garden_lights": "off"
+   },
+   "evening": {
+    "sky": "evening preset: sun -3 deg, strength 0.9",
+    "sun_lamp": "excluded (below horizon)",
+    "room_lights": {
+     "LGT-RM-BATH": 491.2,
+     "LGT-RM-BED2": 760.9,
+     "LGT-RM-BED3": 760.9,
+     "LGT-RM-ENS": 311.3,
+     "LGT-RM-HALL": 520.1,
+     "LGT-RM-LDK": 2654.8,
+     "LGT-RM-LDY": 206.2,
+     "LGT-RM-MBR": 1207.0,
+     "LGT-RM-WIC": 219.5,
+     "LGT-XS-TER": 180.0,
+     "LGT-XS-VER": 180.0
+    },
+    "garden_lights_on": 33,
+    "garden_lights_total_w": 3998.5
+   }
+  },
+  "stats": {
+   "day": {
+    "ext": {
+     "p50": 0.0184,
+     "p99": 1.961,
+     "clipped_pct": 0.0
+    },
+    "int": {
+     "p50": 0.0068,
+     "p99": 1.0143,
+     "clipped_pct": 0.006
+    },
+    "base": {
+     "p50": 0.0,
+     "p99": 3.2821,
+     "clipped_pct": 0.694
+    }
+   },
+   "evening": {
+    "ext": {
+     "p50": 0.041,
+     "p99": 7.3516,
+     "clipped_pct": 0.002
+    },
+    "int": {
+     "p50": 0.7679,
+     "p99": 11.2224,
+     "clipped_pct": 0.868
+    },
+    "base": {
+     "p50": 0.0,
+     "p99": 8.4503,
+     "clipped_pct": 0.024
+    }
+   }
+  },
+  "timing_s": {
+   "uv": 23.7,
+   "normal": 4.7,
+   "bake_day": 416.7,
+   "denoise_day_ext": 1.0,
+   "denoise_day_int": 0.8,
+   "denoise_day_base": 0.8,
+   "bake_evening": 343.6,
+   "denoise_evening_ext": 0.7,
+   "denoise_evening_int": 0.8,
+   "denoise_evening_base": 0.7
+  }
+ },
+ "note": "Illustrative visualization lighting only; not a lighting design. Generated by tools/viz/bake_lightmaps.py."
+}

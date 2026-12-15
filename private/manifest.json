@@ -1,0 +1,62 @@
+{
+ "family_wall": {
+  "frames": [
+   {
+    "id": "F1",
+    "img": "photo_F1.jpg",
+    "photo": [
+     0.5,
+     0.463
+    ]
+   },
+   {
+    "id": "F2",
+    "img": "photo_F2.jpg",
+    "photo": [
+     0.3,
+     0.47
+    ]
+   },
+   {
+    "id": "F3",
+    "img": "photo_F3.jpg",
+    "photo": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "id": "F4",
+    "img": "photo_F4.jpg",
+    "photo": [
+     0.521,
+     0.4
+    ]
+   }
+  ]
+ },
+ "vehicles": [
+  {
+   "id": "SUV",
+   "glb": "lexus_rx.glb",
+   "at": [
+    13.4,
+    -6.4
+   ],
+   "yaw_deg": 180,
+   "z_m": -0.762,
+   "label": "Owner's SUV"
+  },
+  {
+   "id": "PICKUP",
+   "glb": "tacoma.glb",
+   "at": [
+    17.05,
+    -6.6
+   ],
+   "yaw_deg": 180,
+   "z_m": -0.762,
+   "label": "Owner's pickup"
+  }
+ ]
+}

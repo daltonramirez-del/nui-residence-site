@@ -1,0 +1,564 @@
+{
+ "title": "NUI RESIDENCE",
+ "subtitle": "Architectural Experience",
+ "option": "Option C — Balanced Luxury",
+ "location": "Belize (site survey pending)",
+ "status": "PRELIMINARY – ISSUED FOR ARCHITECT REVIEW – NOT STAMPED – NOT APPROVED – NOT FOR CONSTRUCTION",
+ "status_lines": [
+  "PRELIMINARY – ISSUED FOR ARCHITECT REVIEW",
+  "NOT STAMPED – NOT APPROVED",
+  "NOT FOR CONSTRUCTION"
+ ],
+ "revision": "P4C",
+ "issue": "P4 amendment C",
+ "facts": {
+  "gross_floor_area_m2": 149.846,
+  "net_internal_area_m2": 129.6712,
+  "covered_area_m2": 176.78,
+  "decks_m2": {
+   "XS-VER": 18.3,
+   "XS-TER": 8.6376
+  },
+  "envelope_m": [
+   11.6,
+   15.24
+  ],
+  "roof_pitch": [
+   "3:12"
+  ],
+  "roof_degrees": [
+   14.0362
+  ],
+  "roof_high_point_m": 5.218,
+  "ffl_above_assumed_grade_m": 0.762,
+  "bedroom_ceiling_m": 3.048,
+  "living_ceiling_m": [
+   3.048,
+   4.513
+  ],
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "clerestory_glass_m2": 3.6666
+ },
+ "estimate_bzd": {
+  "construction_total": 550788.39,
+  "project_total": 591788.39,
+  "project_with_ac": 609861.69,
+  "budget_target": 390000,
+  "above_target": 201788.39,
+  "above_target_pct": 51.7,
+  "target_note": "the owner's budget figure is a comparison, not a limit; it included parking, which is excluded here",
+  "basis": "preliminary estimate (QS review pending); BZD; not a quotation"
+ },
+ "holds": [
+  "certified boundary survey, levels and orientation",
+  "wastewater feasibility and setbacks",
+  "front entrance structural support (C3 stone cladding shown only as the owner's preferred option A, engineer to select)",
+  "internal step-gutter drainage and overflow",
+  "sprinkler applicability and classification",
+  "rated hurricane protection products and anchorage"
+ ],
+ "open_decisions_open": 24,
+ "materials": [
+  {
+   "id": "MAT-ROOF-01",
+   "name": "standing-seam metal roof covering",
+   "colour": "charcoal",
+   "applies_to": "roof planes F-BED, F-LIV and the upper overhang",
+   "status": "approved appearance; product TBD"
+  },
+  {
+   "id": "MAT-FASCIA-01",
+   "name": "metal fascia, gutters, downpipes",
+   "colour": "to match the roof",
+   "applies_to": "roof edges, gutters",
+   "status": "approved appearance; sizes BY DRAINAGE DESIGNER"
+  },
+  {
+   "id": "MAT-SOFFIT-01",
+   "name": "warm wood-look (timber-look) soffit lining",
+   "colour": "warm wood tone",
+   "applies_to": "eaves, veranda and terrace soffits",
+   "status": "approved appearance; product BY ARCHITECT / OWNER"
+  },
+  {
+   "id": "MAT-RENDER-EXT",
+   "name": "cement render, painted",
+   "colour": "light colour (name TBD)",
+   "applies_to": "exterior wall faces",
+   "status": "approved appearance; colour by owner"
+  },
+  {
+   "id": "MAT-STONE-01",
+   "name": "natural or cast stone veneer",
+   "colour": "TBD (stone type open)",
+   "applies_to": "veranda wall beside the front door and the front column",
+   "status": "approved appearance; extent and stone OPEN"
+  },
+  {
+   "id": "MAT-COLUMN-RENDER",
+   "name": "rendered concrete column",
+   "colour": "light, dark grey base",
+   "applies_to": "the other veranda and terrace columns",
+   "status": "approved appearance; sizes BY ENGINEER"
+  },
+  {
+   "id": "MAT-PLINTH-01",
+   "name": "render to plinth and platform edges",
+   "colour": "dark grey",
+   "applies_to": "below FFL all round, deck edge walls",
+   "status": "approved appearance; colour by owner"
+  },
+  {
+   "id": "MAT-PLASTER-INT",
+   "name": "plaster and paint",
+   "colour": "warm white",
+   "applies_to": "interior wall faces (dry rooms)",
+   "status": "proposed"
+  },
+  {
+   "id": "MAT-TILE-WETWALL",
+   "name": "wall tile to wet walls, plaster and paint elsewhere",
+   "colour": "TBD",
+   "applies_to": "bathroom wall faces (tile extent BY ARCHITECT)",
+   "status": "proposed"
+  },
+  {
+   "id": "MAT-FLOOR-PORCELAIN",
+   "name": "porcelain floor tile",
+   "colour": "TBD",
+   "applies_to": "all rooms",
+   "status": "proposed"
+  },
+  {
+   "id": "MAT-FLOOR-EXT",
+   "name": "slip-resistant porcelain or stone tile",
+   "colour": "TBD",
+   "applies_to": "veranda, terrace, steps",
+   "status": "proposed"
+  },
+  {
+   "id": "MAT-CEILING-PAINT",
+   "name": "painted ceiling (flat on frame; raked / open follows the roof)",
+   "colour": "TBD",
+   "applies_to": "room ceilings",
+   "status": "proposed"
+  },
+  {
+   "id": "MAT-FRAME-BLACK",
+   "name": "window, slider and clerestory frames",
+   "colour": "black",
+   "applies_to": "all glazed openings",
+   "status": "approved appearance; frames and ratings BY ARCHITECT"
+  },
+  {
+   "id": "MAT-GLASS-CLEAR",
+   "name": "clear glass",
+   "colour": "clear",
+   "applies_to": "windows with glazing BY ARCHITECT, clerestory",
+   "status": "approved appearance; safety / impact rating BY ARCHITECT"
+  },
+  {
+   "id": "MAT-GLASS-CLEAR-SAFETY",
+   "name": "clear safety glass",
+   "colour": "clear",
+   "applies_to": "openings marked SAFETY or SAFETY GLAZED",
+   "status": "proposed; rating BY ARCHITECT / SUPPLIER"
+  },
+  {
+   "id": "MAT-GLASS-OBSCURE-SAFETY",
+   "name": "obscure safety glass",
+   "colour": "obscure",
+   "applies_to": "W03, W07 (high bathroom windows)",
+   "status": "proposed"
+  },
+  {
+   "id": "MAT-DOOR-TIMBER",
+   "name": "solid timber entrance door with glazed fanlight",
+   "colour": "TBD",
+   "applies_to": "D01",
+   "status": "approved appearance; door set BY ARCHITECT"
+  },
+  {
+   "id": "MAT-DOOR-FLUSH",
+   "name": "flush interior door",
+   "colour": "TBD",
+   "applies_to": "D03-D08, D11",
+   "status": "BY ARCHITECT"
+  },
+  {
+   "id": "MAT-GUARD-01",
+   "name": "metal posts and rail with timber-look slats",
+   "colour": "TBD",
+   "applies_to": "deck guards, handrails",
+   "status": "infill BY ARCHITECT; loads BY ENGINEER; rail profile not solved"
+  }
+ ],
+ "illustrative_note": "Furniture, styling, planting, terrain, surroundings and lighting are illustrative. The building geometry follows the controlled drawing issue; dimensions on the drawings govern.",
+ "credits": [
+  {
+   "asset": "white_plaster_rough_01",
+   "creator": "Rob Tuytel",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/white_plaster_rough_01"
+  },
+  {
+   "asset": "white_plaster_02",
+   "creator": "Rob Tuytel",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/white_plaster_02"
+  },
+  {
+   "asset": "stacked_stone_wall",
+   "creator": "Dimitrios Savva",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/stacked_stone_wall"
+  },
+  {
+   "asset": "large_floor_tiles_02",
+   "creator": "Rob Tuytel",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/large_floor_tiles_02"
+  },
+  {
+   "asset": "patio_tiles",
+   "creator": "Dario Barresi",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/patio_tiles"
+  },
+  {
+   "asset": "oak_veneer_01",
+   "creator": "Jenelle van Heerden",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/oak_veneer_01"
+  },
+  {
+   "asset": "teak_veneer",
+   "creator": "Jenelle van Heerden",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/teak_veneer"
+  },
+  {
+   "asset": "long_white_tiles",
+   "creator": "Jenelle van Heerden; Sergej Majboroda",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/long_white_tiles"
+  },
+  {
+   "asset": "marble_01",
+   "creator": "Rob Tuytel",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/marble_01"
+  },
+  {
+   "asset": "rough_linen",
+   "creator": "colormass; Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/rough_linen"
+  },
+  {
+   "asset": "leafy_grass",
+   "creator": "Charlotte Baglioni",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/leafy_grass"
+  },
+  {
+   "asset": "gravelly_sand",
+   "creator": "Dario Barresi",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/gravelly_sand"
+  },
+  {
+   "asset": "concrete_floor_painted",
+   "creator": "Rob Tuytel",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/concrete_floor_painted"
+  },
+  {
+   "asset": "island_tree_01",
+   "creator": "Rob Tuytel; Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+   "asset": "island_tree_02",
+   "creator": "Rob Tuytel; Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+   "asset": "island_tree_03",
+   "creator": "Rob Tuytel; Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/island_tree_03"
+  },
+  {
+   "asset": "shrub_01",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/shrub_01"
+  },
+  {
+   "asset": "shrub_02",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/shrub_02"
+  },
+  {
+   "asset": "shrub_04",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/shrub_04"
+  },
+  {
+   "asset": "fern_02",
+   "creator": "Rob Tuytel; Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/fern_02"
+  },
+  {
+   "asset": "potted_plant_01",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/potted_plant_01"
+  },
+  {
+   "asset": "potted_plant_04",
+   "creator": "James Ray Cock",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/potted_plant_04"
+  },
+  {
+   "asset": "pachira_aquatica_01",
+   "creator": "Rob Tuytel; Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+   "asset": "sofa_02",
+   "creator": "Kirill Sannikov",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/sofa_02"
+  },
+  {
+   "asset": "modern_arm_chair_01",
+   "creator": "Vibrant Nordic",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/modern_arm_chair_01"
+  },
+  {
+   "asset": "modern_coffee_table_01",
+   "creator": "Amin",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/modern_coffee_table_01"
+  },
+  {
+   "asset": "dining_chair_02",
+   "creator": "James Ray Cock",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/dining_chair_02"
+  },
+  {
+   "asset": "bar_chair_round_01",
+   "creator": "Dairon Sanchez",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/bar_chair_round_01"
+  },
+  {
+   "asset": "ceiling_fan",
+   "creator": "Ulan Cabanilla",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/ceiling_fan"
+  },
+  {
+   "asset": "modern_ceiling_lamp_01",
+   "creator": "James Ray Cock",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+  },
+  {
+   "asset": "outdoor_table_chair_set_01",
+   "creator": "James Ray Cock",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/outdoor_table_chair_set_01"
+  },
+  {
+   "asset": "throw_pillows_01",
+   "creator": "Serhii Khromov",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/throw_pillows_01"
+  },
+  {
+   "asset": "ceramic_vase_02",
+   "creator": "James Ray Cock",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/ceramic_vase_02"
+  },
+  {
+   "asset": "grass_medium_01",
+   "creator": "Rob Tuytel; Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/grass_medium_01"
+  },
+  {
+   "asset": "grass_medium_02",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/grass_medium_02"
+  },
+  {
+   "asset": "american_walnut_veneer",
+   "creator": "Jenelle van Heerden",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/american_walnut_veneer"
+  },
+  {
+   "asset": "anthurium_botany_01",
+   "creator": "Rico Cilliers, Rob Tuytel",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/anthurium_botany_01"
+  },
+  {
+   "asset": "ash_veneer",
+   "creator": "Jenelle van Heerden",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/ash_veneer"
+  },
+  {
+   "asset": "brass_vase_03",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/brass_vase_03"
+  },
+  {
+   "asset": "brown_leather",
+   "creator": "Rob Tuytel",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/brown_leather"
+  },
+  {
+   "asset": "calathea_orbifolia_01",
+   "creator": "Rico Cilliers, Rob Tuytel",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  {
+   "asset": "ceramic_vase_03",
+   "creator": "James Ray Cock",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/ceramic_vase_03"
+  },
+  {
+   "asset": "covered_car",
+   "creator": "MP",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/covered_car"
+  },
+  {
+   "asset": "curly_teddy_natural",
+   "creator": "Rico Cilliers, colormass",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/curly_teddy_natural"
+  },
+  {
+   "asset": "flower_gazania",
+   "creator": "James Ray Cock, Jenelle van Heerden",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/flower_gazania"
+  },
+  {
+   "asset": "food_apple_01",
+   "creator": "Oliver Harries",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/food_apple_01"
+  },
+  {
+   "asset": "food_lime_01",
+   "creator": "Oliver Harries",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/food_lime_01"
+  },
+  {
+   "asset": "grass_bermuda_01",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/grass_bermuda_01"
+  },
+  {
+   "asset": "grey_oak_veneer_01",
+   "creator": "Jenelle van Heerden",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/grey_oak_veneer_01"
+  },
+  {
+   "asset": "hessian_230",
+   "creator": "Rico Cilliers, colormass",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/hessian_230"
+  },
+  {
+   "asset": "knitted_fleece",
+   "creator": "Rico Cilliers, colormass",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/knitted_fleece"
+  },
+  {
+   "asset": "mid_century_lounge_chair",
+   "creator": "Kuutti Siitonen",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/mid_century_lounge_chair"
+  },
+  {
+   "asset": "periwinkle_plant",
+   "creator": "Amal Kumar",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/periwinkle_plant"
+  },
+  {
+   "asset": "shrub_03",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/shrub_03"
+  },
+  {
+   "asset": "shrub_sorrel_01",
+   "creator": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/shrub_sorrel_01"
+  },
+  {
+   "asset": "wooden_bowl_01",
+   "creator": "Oliver Harries",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/wooden_bowl_01"
+  },
+  {
+   "asset": "wooden_bowl_02",
+   "creator": "Kuutti Siitonen",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/wooden_bowl_02"
+  }
+ ],
+ "software": [
+  {
+   "name": "three.js",
+   "license": "MIT"
+  },
+  {
+   "name": "Vite",
+   "license": "MIT"
+  },
+  {
+   "name": "Cormorant Garamond",
+   "license": "SIL OFL 1.1"
+  },
+  {
+   "name": "Inter",
+   "license": "SIL OFL 1.1"
+  },
+  {
+   "name": "Blender (rendering)",
+   "license": "GPL (tool only; no code shipped)"
+  }
+ ]
+}

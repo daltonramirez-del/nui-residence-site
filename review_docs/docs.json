@@ -1,0 +1,77 @@
+{
+ "docs": [
+  {
+   "n": 1,
+   "title": "Complete Architectural Drawings",
+   "file": "01_Complete_Architectural_Drawings.pdf",
+   "bytes": 1552265,
+   "kind": "PDF",
+   "view": true,
+   "sha256": "e97439097aeae4875399ad4805b9dca3bd93acaf366c5050058d67b0f06bde14"
+  },
+  {
+   "n": 4,
+   "title": "Structural and Engineering Drawings",
+   "file": "04_Structural_and_Engineering_Drawings.pdf",
+   "bytes": 269261,
+   "kind": "PDF",
+   "view": true,
+   "sha256": "9b81b94f7bda7e5e2540686c773ab66af9bc473e2db28448ca29850dc585dbd7"
+  },
+  {
+   "n": 5,
+   "title": "Electrical and Plumbing Drawings",
+   "file": "05_Electrical_and_Plumbing_Drawings.pdf",
+   "bytes": 414396,
+   "kind": "PDF",
+   "view": true,
+   "sha256": "19785698a95a01082c41e0eed49293410f6d6218b556aaa12dc79131d919b704"
+  },
+  {
+   "n": 7,
+   "title": "Architectural Design Summary",
+   "file": "07_Architectural_Design_Summary.pdf",
+   "bytes": 9622433,
+   "kind": "PDF",
+   "view": true,
+   "sha256": "512897487a523377268193a902f60b203a1b408c3ad193ba7b31e775758c861b"
+  },
+  {
+   "n": 8,
+   "title": "Site and Survey Information",
+   "file": "08_Site_and_Survey_Information.pdf",
+   "bytes": 150109,
+   "kind": "PDF",
+   "view": true,
+   "sha256": "409fbf172eaed99b6d44a1f2a9556863b44fd31a896260853b6b60e006795fe7"
+  },
+  {
+   "n": 9,
+   "title": "Belize CBA Compliance Checklist",
+   "file": "09_Belize_CBA_Compliance_Checklist.pdf",
+   "bytes": 323613,
+   "kind": "PDF",
+   "view": true,
+   "sha256": "122dc1a77413a75eb8caaf9a259bfb85784414afb42a642e1be53919a33517a8"
+  },
+  {
+   "n": 11,
+   "title": "Drawing Register and Revision History",
+   "file": "11_Drawing_Register_and_Revision_History.pdf",
+   "bytes": 179683,
+   "kind": "PDF",
+   "view": true,
+   "sha256": "1b8ffb878db95af27d3945557628730c775bb2e21c20582a55defe47ba695f95"
+  },
+  {
+   "n": 12,
+   "title": "START HERE",
+   "file": "12_START_HERE.pdf",
+   "bytes": 83736,
+   "kind": "PDF",
+   "view": true,
+   "sha256": "e8942d4f4666b84ba87a7c3761951c5436782e0327b89c025e833a6311a14faa"
+  }
+ ],
+ "note": "Copies of the issued architectural review package (PRELIMINARY - ISSUED FOR ARCHITECT REVIEW; NOT STAMPED - NOT APPROVED; NOT FOR CONSTRUCTION), each checked against the package manifest when this build was made."
+}

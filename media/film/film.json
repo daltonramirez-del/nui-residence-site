@@ -1,0 +1,55 @@
+{
+ "title": "NUI Residence: Cinematic Home Tour",
+ "video": "./media/film/nui_film_1080p.mp4",
+ "poster": "./media/film/film_poster.jpg",
+ "captions": "./media/film/film.en.vtt",
+ "duration_s": 60,
+ "transcript": [
+  {
+   "t": 3.0,
+   "text": "Welcome home."
+  },
+  {
+   "t": 5.5,
+   "text": "On a quiet plot in Belize, a single-storey concrete residence rests beneath a split roof."
+  },
+  {
+   "t": 11.8,
+   "text": "Where the two roofs meet, a band of high glass draws soft daylight deep into the house."
+  },
+  {
+   "t": 17.8,
+   "text": "Step in from the veranda, and the living room, dining and kitchen open into one generous space, under a ceiling that rises toward the garden."
+  },
+  {
+   "t": 27.2,
+   "text": "Morning light falls across the kitchen island."
+  },
+  {
+   "t": 30.4,
+   "text": "In the afternoon, the breeze can cross the room, from the front veranda to the rear terrace."
+  },
+  {
+   "t": 36.8,
+   "text": "Three bedrooms sit along a calm, top-lit hall."
+  },
+  {
+   "t": 40.3,
+   "text": "The master suite has its own walk-in closet and bathroom."
+  },
+  {
+   "t": 44.2,
+   "text": "As evening settles, warm lights come on room by room, and the terrace becomes the place to end the day."
+  },
+  {
+   "t": 51.9,
+   "text": "NUI Residence."
+  },
+  {
+   "t": 53.5,
+   "text": "A different way of living."
+  }
+ ],
+ "credit": "Rendered from the project's Blender model; furniture, planting and surroundings are illustrative.",
+ "voice_note": "Narration is a synthetic voice."
+}

@@ -1,0 +1,5 @@
+{"note": "Exactly two programmes (P4E review 12), both original procedural animations made for this project in Blender (tools/viz/tv_programs.py); no third-party footage; no sound track.",
+ "channels": [
+  {"id": "beautiful-belize", "title": "Beautiful Belize", "video": "./media/tv/beautiful_belize.mp4", "videoWebm": "./media/tv/beautiful_belize.webm", "poster": "./media/tv/beautiful_belize_poster.jpg", "hasAudio": false, "credit": "Original illustrative animation (not location footage)", "rooms": ["RM-LDK", "RM-MBR"]},
+  {"id": "adventure", "title": "The Paper Boat", "video": "./media/tv/adventure.mp4", "videoWebm": "./media/tv/adventure.webm", "poster": "./media/tv/adventure_poster.jpg", "hasAudio": false, "credit": "Original animated adventure for the children's rooms", "rooms": ["RM-BED2", "RM-BED3"]}
+ ]}

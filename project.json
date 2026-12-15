@@ -1,0 +1,326 @@
+{
+ "schema": "architectural-platform/project@1",
+ "id": "nui-residence",
+ "name": "NUI Residence",
+ "brand": {
+  "mark": "NUI",
+  "name": "RESIDENCE",
+  "title": "NUI RESIDENCE",
+  "subtitle": "Architectural Experience"
+ },
+ "description": "NUI Residence, Option C Balanced Luxury: preliminary architectural presentation for architect review. Not stamped, not approved, not for construction.",
+ "headline": "Experience a different way of living",
+ "tagline": "A single-storey concrete home under a split roof, with three bedrooms, an open living space and a band of high glass where the roofs meet. Presented from the issued drawings.",
+ "status": "PRELIMINARY – ISSUED FOR ARCHITECT REVIEW · NOT STAMPED – NOT APPROVED · NOT FOR CONSTRUCTION",
+ "viewer": {
+  "centre": [
+   5.8,
+   7.6,
+   1.2
+  ],
+  "overview_from": [
+   -9,
+   -13,
+   6
+  ],
+  "dollhouse_from": [
+   -8.5,
+   -9.5,
+   15
+  ],
+  "modules": [
+   "shell",
+   "roof",
+   "ceilings",
+   "clerestory",
+   "doors",
+   "interiors",
+   "site"
+  ],
+  "far_module": "site_far",
+  "cut_module": "dollhouse_cut"
+ },
+ "home": {
+  "hero": "EXT-01-HERO",
+  "living": "INT-01-LIVING",
+  "axon": "AX-01-ROOF-OFF",
+  "kitchen": "INT-02-KITCHEN",
+  "dusk": [
+   "EXT-07-DUSK",
+   "EXT-04-REAR-TERRACE"
+  ]
+ },
+ "tour": [
+  {
+   "id": "01",
+   "title": "Arrival",
+   "dur": 17,
+   "from": [
+    -14,
+    -22,
+    7
+   ],
+   "to": [
+    -3.6,
+    -10.4,
+    1.6
+   ],
+   "look": [
+    6,
+    3.6,
+    1.9
+   ],
+   "preset": "golden",
+   "caption": "This is the NUI Residence: a single-storey concrete home under a split roof. Two mono-pitch roofs meet at a band of high glass."
+  },
+  {
+   "id": "02",
+   "title": "The front",
+   "dur": 16,
+   "from": [
+    7.7,
+    -16,
+    1.6
+   ],
+   "to": [
+    7.7,
+    -9,
+    1.5
+   ],
+   "look": [
+    7.7,
+    2,
+    2.2
+   ],
+   "preset": "midday",
+   "caption": "The floor sits seven hundred and sixty-two millimetres above the assumed ground. A path leads to the steps and the covered front veranda."
+  },
+  {
+   "id": "03",
+   "title": "Veranda",
+   "dur": 16,
+   "from": [
+    11.5,
+    -4,
+    1.0
+   ],
+   "to": [
+    9.8,
+    -1.2,
+    0.95
+   ],
+   "look": [
+    6.5,
+    1.5,
+    1.5
+   ],
+   "preset": "midday",
+   "doors": true,
+   "caption": "The veranda is eighteen square metres, with guards on its open edges. A three-metre sliding door opens the living room to it."
+  },
+  {
+   "id": "04",
+   "title": "Living room",
+   "dur": 18,
+   "from": [
+    7.6,
+    1.2,
+    1.6
+   ],
+   "to": [
+    5.85,
+    2.95,
+    1.6
+   ],
+   "look": [
+    10.6,
+    7.6,
+    1.6
+   ],
+   "preset": "midday",
+   "doors": true,
+   "caption": "Inside, living, dining and kitchen share one room of about forty-eight square metres. The ceiling follows the roof, rising from just over three metres to four and a half."
+  },
+  {
+   "id": "05",
+   "title": "Kitchen",
+   "dur": 16,
+   "from": [
+    9.4,
+    5.0,
+    1.6
+   ],
+   "to": [
+    9.0,
+    5.6,
+    1.6
+   ],
+   "look": [
+    6.2,
+    8.9,
+    1.3
+   ],
+   "preset": "midday",
+   "caption": "The kitchen runs along the inner wall, with an island facing the living space. Finishes shown are the approved appearance; products are still to be chosen."
+  },
+  {
+   "id": "06",
+   "title": "Dining and terrace",
+   "dur": 16,
+   "from": [
+    8.8,
+    9.0,
+    1.6
+   ],
+   "to": [
+    10.2,
+    11.0,
+    1.6
+   ],
+   "look": [
+    9.5,
+    16,
+    1.2
+   ],
+   "preset": "golden",
+   "doors": true,
+   "caption": "Dining sits at the back, beside a second sliding door to the rear terrace, so air can move straight through the house."
+  },
+  {
+   "id": "07",
+   "title": "Hall and clerestory",
+   "dur": 17,
+   "from": [
+    4.7,
+    2.7,
+    1.6
+   ],
+   "to": [
+    4.7,
+    5.0,
+    1.6
+   ],
+   "look": [
+    5.2,
+    9.5,
+    3.7
+   ],
+   "preset": "midday",
+   "caption": "The hall is open to the roof. The clerestory glass, high in the wall where the two roofs meet, brings daylight into the middle of the house."
+  },
+  {
+   "id": "08",
+   "title": "Bedrooms",
+   "dur": 17,
+   "from": [
+    -6,
+    5,
+    13
+   ],
+   "to": [
+    -3.5,
+    4.5,
+    11
+   ],
+   "look": [
+    2.2,
+    5.4,
+    0
+   ],
+   "preset": "midday",
+   "doll": true,
+   "caption": "Three bedrooms open off the hall. Bedrooms two and three are each about fourteen square metres, with a shared bathroom between them."
+  },
+  {
+   "id": "09",
+   "title": "Master suite",
+   "dur": 16,
+   "from": [
+    -2,
+    18,
+    11
+   ],
+   "to": [
+    0,
+    16.5,
+    9.5
+   ],
+   "look": [
+    4.5,
+    12.6,
+    0
+   ],
+   "preset": "midday",
+   "doll": true,
+   "caption": "The master bedroom, at twenty-two square metres, has a walk-in closet and its own ensuite."
+  },
+  {
+   "id": "10",
+   "title": "The roof",
+   "dur": 17,
+   "from": [
+    -12,
+    -10,
+    16
+   ],
+   "to": [
+    -9,
+    22,
+    14
+   ],
+   "look": [
+    5.8,
+    7.6,
+    2
+   ],
+   "preset": "midday",
+   "caption": "Both roofs pitch at three in twelve. The roof structure, its fixings and hurricane design are for a registered engineer to design and certify."
+  },
+  {
+   "id": "11",
+   "title": "Evening",
+   "dur": 17,
+   "from": [
+    17,
+    23,
+    1.0
+   ],
+   "to": [
+    13.5,
+    19,
+    1.1
+   ],
+   "look": [
+    7.5,
+    11.5,
+    1.6
+   ],
+   "preset": "evening",
+   "lights": true,
+   "caption": "In the evening the terrace and the living room glow through the glass. Landscape and furniture throughout are illustrative."
+  },
+  {
+   "id": "12",
+   "title": "Status",
+   "dur": 15,
+   "from": [
+    -6,
+    -18,
+    4
+   ],
+   "to": [
+    -9,
+    -13,
+    6
+   ],
+   "look": [
+    5.8,
+    7.6,
+    1.2
+   ],
+   "preset": "night",
+   "lights": true,
+   "caption": "This design is preliminary and issued for architect review. It is not stamped, not approved, and not for construction. Thank you."
+  }
+ ]
+}

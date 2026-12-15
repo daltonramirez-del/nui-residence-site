@@ -1,0 +1,1228 @@
+{
+ "files": 190,
+ "bytes": 12023784,
+ "references": 223,
+ "stale_removed": 0,
+ "modules": {
+  "ceilings.glb": {
+   "images_moved": 3,
+   "glb_bytes_removed": 575884,
+   "glb_bytes": 30060
+  },
+  "clerestory.glb": {
+   "images_moved": 0,
+   "glb_bytes_removed": 0,
+   "glb_bytes": 12552
+  },
+  "dollhouse_cut.glb": {
+   "images_moved": 12,
+   "glb_bytes_removed": 2128900,
+   "glb_bytes": 70876
+  },
+  "doors.glb": {
+   "images_moved": 3,
+   "glb_bytes_removed": 221624,
+   "glb_bytes": 47300
+  },
+  "interiors.glb": {
+   "images_moved": 106,
+   "glb_bytes_removed": 4258396,
+   "glb_bytes": 2516544
+  },
+  "roof.glb": {
+   "images_moved": 3,
+   "glb_bytes_removed": 350372,
+   "glb_bytes": 41540
+  },
+  "shell.glb": {
+   "images_moved": 25,
+   "glb_bytes_removed": 3613160,
+   "glb_bytes": 468108
+  },
+  "site.glb": {
+   "images_moved": 64,
+   "glb_bytes_removed": 4932344,
+   "glb_bytes": 1024080
+  },
+  "site_far.glb": {
+   "images_moved": 7,
+   "glb_bytes_removed": 841964,
+   "glb_bytes": 86100
+  }
+ },
+ "textures": {
+  "93e6ef01374f23d5a16a.webp": {
+   "bytes": 178594,
+   "used_by": [
+    "ceilings:white_plaster_02_nor_gl_2k",
+    "dollhouse_cut:white_plaster_02_nor_gl_2k",
+    "shell:white_plaster_02_nor_gl_2k"
+   ]
+  },
+  "522e86f282ef3d371fea.webp": {
+   "bytes": 353222,
+   "used_by": [
+    "ceilings:MAT-PLASTER-INT_albedo",
+    "dollhouse_cut:MAT-PLASTER-INT_albedo",
+    "shell:MAT-PLASTER-INT_albedo"
+   ]
+  },
+  "1a8720f8e5153e8d53a1.webp": {
+   "bytes": 43854,
+   "used_by": [
+    "ceilings:white_plaster_02_rough_2k",
+    "dollhouse_cut:white_plaster_02_rough_2k",
+    "shell:white_plaster_02_rough_2k"
+   ]
+  },
+  "212003aea8a8fd55171f.webp": {
+   "bytes": 36868,
+   "used_by": [
+    "dollhouse_cut:white_plaster_rough_01_nor_gl_2k",
+    "shell:white_plaster_rough_01_nor_gl_2k"
+   ]
+  },
+  "9d4d1e582d030efd577f.webp": {
+   "bytes": 379854,
+   "used_by": [
+    "dollhouse_cut:MAT-RENDER-EXT_albedo",
+    "shell:MAT-RENDER-EXT_albedo"
+   ]
+  },
+  "68399a9b0f9010a2343e.webp": {
+   "bytes": 353880,
+   "used_by": [
+    "dollhouse_cut:white_plaster_rough_01_rough_2k",
+    "shell:white_plaster_rough_01_rough_2k"
+   ]
+  },
+  "c9de22f917caea36c985.webp": {
+   "bytes": 282822,
+   "used_by": [
+    "dollhouse_cut:stacked_stone_wall_nor_gl_2k",
+    "shell:stacked_stone_wall_nor_gl_2k",
+    "site:stacked_stone_wall_nor_gl_2k"
+   ]
+  },
+  "1de695dc715644fa55b9.webp": {
+   "bytes": 203210,
+   "used_by": [
+    "dollhouse_cut:MAT-STONE-01_albedo",
+    "shell:MAT-STONE-01_albedo"
+   ]
+  },
+  "5ddc66a652c9801730ad.webp": {
+   "bytes": 102576,
+   "used_by": [
+    "dollhouse_cut:stacked_stone_wall_rough_2k",
+    "shell:stacked_stone_wall_rough_2k",
+    "site:stacked_stone_wall_rough_2k"
+   ]
+  },
+  "e464b8b0d4c0b97f4f9c.webp": {
+   "bytes": 81244,
+   "used_by": [
+    "dollhouse_cut:long_white_tiles_nor_gl_2k",
+    "shell:long_white_tiles_nor_gl_2k"
+   ]
+  },
+  "e32082ca488c97b567c2.webp": {
+   "bytes": 65558,
+   "used_by": [
+    "dollhouse_cut:MAT-TILE-WETWALL_albedo",
+    "shell:MAT-TILE-WETWALL_albedo"
+   ]
+  },
+  "4d4d4a2a3d70b843a31a.webp": {
+   "bytes": 46788,
+   "used_by": [
+    "dollhouse_cut:long_white_tiles_rough_2k",
+    "shell:long_white_tiles_rough_2k"
+   ]
+  },
+  "6b8b09e588a77c610cd6.webp": {
+   "bytes": 9932,
+   "used_by": [
+    "doors:teak_veneer_nor_gl_2k"
+   ]
+  },
+  "05174d26fe11b0be7d54.webp": {
+   "bytes": 72348,
+   "used_by": [
+    "doors:teak_veneer_diff_2k"
+   ]
+  },
+  "577811775e3106412ce1.webp": {
+   "bytes": 139172,
+   "used_by": [
+    "doors:teak_veneer_rough_2k"
+   ]
+  },
+  "24f710ca034e02e60c41.webp": {
+   "bytes": 23600,
+   "used_by": [
+    "interiors:rough_linen_nor_gl_1k"
+   ]
+  },
+  "8400384a1f2c70e6f3d6.webp": {
+   "bytes": 21006,
+   "used_by": [
+    "interiors:INT-CURTAIN-SAND_albedo"
+   ]
+  },
+  "f7730b6db9fcabe9865d.webp": {
+   "bytes": 63108,
+   "used_by": [
+    "interiors:rough_linen_rough_1k"
+   ]
+  },
+  "6140ff68405293adb36a.webp": {
+   "bytes": 16038,
+   "used_by": [
+    "interiors:INT-CURTAIN-BLUEGREY_albedo"
+   ]
+  },
+  "856625bf2d3bcffbc778.webp": {
+   "bytes": 26138,
+   "used_by": [
+    "interiors:INT-CURTAIN-OAT_albedo"
+   ]
+  },
+  "74232c25e2366de30b70.webp": {
+   "bytes": 10116,
+   "used_by": [
+    "interiors:american_walnut_veneer_nor_gl_2k"
+   ]
+  },
+  "4526f51d81f239e98f9a.webp": {
+   "bytes": 3330,
+   "used_by": [
+    "interiors:INT-WALNUT_albedo"
+   ]
+  },
+  "b33be0c57a2d8d6a946c.webp": {
+   "bytes": 128314,
+   "used_by": [
+    "interiors:american_walnut_veneer_rough_2k"
+   ]
+  },
+  "6d4cd16e99efaf78fa19.webp": {
+   "bytes": 1110,
+   "used_by": [
+    "interiors:ash_veneer_nor_gl_2k"
+   ]
+  },
+  "04b3da25364106b16152.webp": {
+   "bytes": 14448,
+   "used_by": [
+    "interiors:INT-ASH_albedo"
+   ]
+  },
+  "43ee2164b513a871e9bf.webp": {
+   "bytes": 38432,
+   "used_by": [
+    "interiors:ash_veneer_rough_2k"
+   ]
+  },
+  "f01ac0af6f353bfdde47.webp": {
+   "bytes": 10078,
+   "used_by": [
+    "interiors:INT-LINEN-SAND_albedo"
+   ]
+  },
+  "64c4bbd358a9bc7a41a2.webp": {
+   "bytes": 22394,
+   "used_by": [
+    "interiors:INT-LINEN-IVORY_albedo"
+   ]
+  },
+  "8c82e1586a5bee495806.webp": {
+   "bytes": 60804,
+   "used_by": [
+    "interiors:RUG-BED2"
+   ]
+  },
+  "2fde4d7855967605fa7b.webp": {
+   "bytes": 3232,
+   "used_by": [
+    "interiors:INT-LINEN-RUST_albedo"
+   ]
+  },
+  "ba0157ade9ef287ae0ff.webp": {
+   "bytes": 20732,
+   "used_by": [
+    "interiors:oak_veneer_01_nor_gl_2k",
+    "roof:oak_veneer_01_nor_gl_2k",
+    "shell:oak_veneer_01_nor_gl_2k"
+   ]
+  },
+  "bbfaecebd0a90a8f38cd.webp": {
+   "bytes": 54862,
+   "used_by": [
+    "interiors:INT-OAK_albedo"
+   ]
+  },
+  "b58a3b8c84d777811929.webp": {
+   "bytes": 238584,
+   "used_by": [
+    "interiors:oak_veneer_01_rough_2k",
+    "roof:oak_veneer_01_rough_2k",
+    "shell:oak_veneer_01_rough_2k"
+   ]
+  },
+  "42ad94600928673d47e8.webp": {
+   "bytes": 29748,
+   "used_by": [
+    "interiors:INT-LAMPSHADE-LINEN_albedo"
+   ]
+  },
+  "f95b17d879018c29f585.webp": {
+   "bytes": 5572,
+   "used_by": [
+    "interiors:INT-LINEN-BLUEGREY_albedo"
+   ]
+  },
+  "afcc756a5469a75d7a37.webp": {
+   "bytes": 50110,
+   "used_by": [
+    "interiors:RUG-BED3"
+   ]
+  },
+  "b5aa50e72f0cccfcd7d0.webp": {
+   "bytes": 57812,
+   "used_by": [
+    "interiors:dining_chair_02_nor_gl_1k"
+   ]
+  },
+  "406b48c60b0f7e97c071.webp": {
+   "bytes": 36380,
+   "used_by": [
+    "interiors:dining_chair_02_diff_1k"
+   ]
+  },
+  "5466faceeb2469f390e0.webp": {
+   "bytes": 72930,
+   "used_by": [
+    "interiors:dining_chair_02_arm_1k"
+   ]
+  },
+  "2ead6fda539c83a76a6b.webp": {
+   "bytes": 5226,
+   "used_by": [
+    "interiors:marble_01_nor_gl_2k"
+   ]
+  },
+  "ff43a87e8afdcfe9273e.webp": {
+   "bytes": 78344,
+   "used_by": [
+    "interiors:INT-COUNTER-STONE_albedo"
+   ]
+  },
+  "e51a05aa1664252b2358.webp": {
+   "bytes": 13078,
+   "used_by": [
+    "interiors:marble_01_rough_2k"
+   ]
+  },
+  "a2d22f54b983e384b51c.webp": {
+   "bytes": 28562,
+   "used_by": [
+    "interiors:curly_teddy_natural_nor_gl_2k"
+   ]
+  },
+  "8dc42279fce4b80e18ef.webp": {
+   "bytes": 28530,
+   "used_by": [
+    "interiors:INT-BOUCLE-OAT_albedo"
+   ]
+  },
+  "7e3300128916edc1df78.webp": {
+   "bytes": 84716,
+   "used_by": [
+    "interiors:curly_teddy_natural_rough_2k"
+   ]
+  },
+  "f1ea66f80df5afe527c5.webp": {
+   "bytes": 1054,
+   "used_by": [
+    "interiors:INT-LINEN-OLIVE_albedo"
+   ]
+  },
+  "96c64bade311fc068382.webp": {
+   "bytes": 61688,
+   "used_by": [
+    "interiors:knitted_fleece_nor_gl_1k"
+   ]
+  },
+  "3ffb8e144756cdf02eac.webp": {
+   "bytes": 56002,
+   "used_by": [
+    "interiors:INT-KNIT-OLIVE_albedo"
+   ]
+  },
+  "124e2734fb01cefb22fa.webp": {
+   "bytes": 48696,
+   "used_by": [
+    "interiors:knitted_fleece_rough_1k"
+   ]
+  },
+  "857e4925a1cca93fd11d.webp": {
+   "bytes": 5346,
+   "used_by": [
+    "interiors:INT-BOUCLE-STONE_albedo"
+   ]
+  },
+  "9c2d7371d6e25f220d4c.webp": {
+   "bytes": 28928,
+   "used_by": [
+    "interiors:RUG-MBR"
+   ]
+  },
+  "b3e0b9d487ee9ae650f3.webp": {
+   "bytes": 1456,
+   "used_by": [
+    "interiors:INT-DUVET-CLAY_albedo"
+   ]
+  },
+  "3656783ad829578ae3c1.webp": {
+   "bytes": 91636,
+   "used_by": [
+    "interiors:mid_century_lounge_chair_nor_gl_1k"
+   ]
+  },
+  "c1293f8a8f95f4336683.webp": {
+   "bytes": 92908,
+   "used_by": [
+    "interiors:mid_century_lounge_chair_diff_1k"
+   ]
+  },
+  "53bc0a854582bd002727.webp": {
+   "bytes": 88090,
+   "used_by": [
+    "interiors:mid_century_lounge_chair_arm_1k"
+   ]
+  },
+  "0282c68fee7f41efa2e6.webp": {
+   "bytes": 3628,
+   "used_by": [
+    "interiors:grey_oak_veneer_01_nor_gl_2k"
+   ]
+  },
+  "40402a3cd3435d5680a1.webp": {
+   "bytes": 45332,
+   "used_by": [
+    "interiors:INT-KITCHEN-OAK_albedo"
+   ]
+  },
+  "203c02f7b4ac5bcd576a.webp": {
+   "bytes": 161208,
+   "used_by": [
+    "interiors:grey_oak_veneer_01_rough_2k"
+   ]
+  },
+  "88fb3f1a81799e62c182.webp": {
+   "bytes": 31508,
+   "used_by": [
+    "interiors:concrete_floor_painted_nor_gl_1k",
+    "shell:concrete_floor_painted_nor_gl_1k",
+    "site:concrete_floor_painted_nor_gl_1k"
+   ]
+  },
+  "f2616b7a9c3c18990eef.webp": {
+   "bytes": 186712,
+   "used_by": [
+    "interiors:MAT-PLINTH-01_albedo",
+    "shell:MAT-PLINTH-01_albedo"
+   ]
+  },
+  "9113641df4890f3294e1.webp": {
+   "bytes": 55090,
+   "used_by": [
+    "interiors:concrete_floor_painted_rough_1k",
+    "shell:concrete_floor_painted_rough_1k",
+    "site:concrete_floor_painted_rough_1k"
+   ]
+  },
+  "ab239e58472e5922e397.webp": {
+   "bytes": 16530,
+   "used_by": [
+    "interiors:ART-BED2"
+   ]
+  },
+  "7a55d48164905bf42ebb.webp": {
+   "bytes": 20222,
+   "used_by": [
+    "interiors:ART-BED3"
+   ]
+  },
+  "406d341bb41c567671b1.webp": {
+   "bytes": 56298,
+   "used_by": [
+    "interiors:ART-LIVING"
+   ]
+  },
+  "e702da6d3b1731bad849.webp": {
+   "bytes": 14614,
+   "used_by": [
+    "interiors:ART-MBR"
+   ]
+  },
+  "701b162096f03b39c52e.webp": {
+   "bytes": 75158,
+   "used_by": [
+    "interiors:hessian_230_nor_gl_2k"
+   ]
+  },
+  "2cf045bef25df273156e.webp": {
+   "bytes": 87486,
+   "used_by": [
+    "interiors:INT-JUTE-RUG_albedo"
+   ]
+  },
+  "deb0bc6c07545e2612b2.webp": {
+   "bytes": 60670,
+   "used_by": [
+    "interiors:hessian_230_rough_2k"
+   ]
+  },
+  "b93c53070135e9584860.webp": {
+   "bytes": 85412,
+   "used_by": [
+    "interiors:INT-BATHMAT_albedo"
+   ]
+  },
+  "aaea756f786a4c9db72d.webp": {
+   "bytes": 49800,
+   "used_by": [
+    "interiors:wooden_bowl_02_nor_gl_1k"
+   ]
+  },
+  "5c13aab74d1e71a114bd.webp": {
+   "bytes": 55320,
+   "used_by": [
+    "interiors:wooden_bowl_02_diff_1k"
+   ]
+  },
+  "e308fe84fa1ea249e832.webp": {
+   "bytes": 43932,
+   "used_by": [
+    "interiors:wooden_bowl_02_arm_1k"
+   ]
+  },
+  "82a89d38e8e261b15cc8.webp": {
+   "bytes": 14950,
+   "used_by": [
+    "interiors:brass_vase_03_nor_gl_1k"
+   ]
+  },
+  "493236af903d7b77baea.webp": {
+   "bytes": 29620,
+   "used_by": [
+    "interiors:brass_vase_03_diff_1k"
+   ]
+  },
+  "9e33f16e2c2a9b915b76.webp": {
+   "bytes": 18478,
+   "used_by": [
+    "interiors:brass_vase_03_arm_1k"
+   ]
+  },
+  "3e4caaaf943204209665.webp": {
+   "bytes": 22136,
+   "used_by": [
+    "interiors:food_lime_01_nor_gl_1k"
+   ]
+  },
+  "8cc389596c41b090d25d.webp": {
+   "bytes": 26542,
+   "used_by": [
+    "interiors:food_lime_01_diff_1k"
+   ]
+  },
+  "c0e2ee4d16fff8655504.webp": {
+   "bytes": 21340,
+   "used_by": [
+    "interiors:food_lime_01_rough_1k"
+   ]
+  },
+  "7a8154369e2d02fd2d8e.webp": {
+   "bytes": 4932,
+   "used_by": [
+    "interiors:food_apple_01_nor_gl_1k"
+   ]
+  },
+  "2b2f8d3cf6e29cbd70c0.webp": {
+   "bytes": 37990,
+   "used_by": [
+    "interiors:food_apple_01_diff_1k"
+   ]
+  },
+  "31d40d819b2b3c9cbd74.webp": {
+   "bytes": 12506,
+   "used_by": [
+    "interiors:food_apple_01_rough_1k"
+   ]
+  },
+  "88b2ef29c2a6dbecd3bc.webp": {
+   "bytes": 25534,
+   "used_by": [
+    "interiors:wooden_bowl_01_nor_gl_1k"
+   ]
+  },
+  "55d8a48b517b9e816c4d.webp": {
+   "bytes": 20650,
+   "used_by": [
+    "interiors:wooden_bowl_01_diff_1k"
+   ]
+  },
+  "7437cfcc4a744afedbbf.webp": {
+   "bytes": 18854,
+   "used_by": [
+    "interiors:wooden_bowl_01_arm_1k"
+   ]
+  },
+  "eb072483fc48d1839b3d.webp": {
+   "bytes": 43138,
+   "used_by": [
+    "interiors:modern_ceiling_lamp_01_nor_gl_1k"
+   ]
+  },
+  "ef0aee45231303d41dfe.webp": {
+   "bytes": 33050,
+   "used_by": [
+    "interiors:modern_ceiling_lamp_01_diff_1k"
+   ]
+  },
+  "4e32646af5ac87537e0d.webp": {
+   "bytes": 51106,
+   "used_by": [
+    "interiors:modern_ceiling_lamp_01_arm_1k"
+   ]
+  },
+  "2e4c51fcf587a3b2032f.webp": {
+   "bytes": 22268,
+   "used_by": [
+    "interiors:anthurium_botany_01_nor_gl_1k"
+   ]
+  },
+  "c7a0755077ce37c49e22.webp": {
+   "bytes": 15826,
+   "used_by": [
+    "interiors:anthurium_botany_01_diff_1k"
+   ]
+  },
+  "6500c35e00a2a7ea8c3e.webp": {
+   "bytes": 17090,
+   "used_by": [
+    "interiors:anthurium_botany_01_arm_1k"
+   ]
+  },
+  "dd0e8093021c18006512.webp": {
+   "bytes": 24482,
+   "used_by": [
+    "interiors:calathea_orbifolia_01_nor_gl_1k"
+   ]
+  },
+  "7d9e51e7a7e03b68824f.webp": {
+   "bytes": 18490,
+   "used_by": [
+    "interiors:calathea_orbifolia_01_diff_1k"
+   ]
+  },
+  "fa3a26dacf758499435e.webp": {
+   "bytes": 13608,
+   "used_by": [
+    "interiors:calathea_orbifolia_01_arm_1k"
+   ]
+  },
+  "d65571364ee04b31bd61.webp": {
+   "bytes": 57042,
+   "used_by": [
+    "interiors:potted_plant_04_nor_gl_1k"
+   ]
+  },
+  "c496bc398a7e3f82bc07.webp": {
+   "bytes": 37640,
+   "used_by": [
+    "interiors:potted_plant_04_diff_1k"
+   ]
+  },
+  "c93e3b5973fd6bcedfdd.webp": {
+   "bytes": 20740,
+   "used_by": [
+    "interiors:potted_plant_04_arm_1k"
+   ]
+  },
+  "3897031a917bc7e61e92.webp": {
+   "bytes": 33450,
+   "used_by": [
+    "interiors:potted_plant_01_leaves_nor_gl_1k"
+   ]
+  },
+  "42a724fa28e81b10e98b.webp": {
+   "bytes": 23924,
+   "used_by": [
+    "interiors:potted_plant_01_leaves_diff_1k"
+   ]
+  },
+  "a9442616113f10b1f50a.webp": {
+   "bytes": 10682,
+   "used_by": [
+    "interiors:potted_plant_01_leaves_rough_1k"
+   ]
+  },
+  "4e1a59010f17c9863d17.webp": {
+   "bytes": 34406,
+   "used_by": [
+    "interiors:potted_plant_01_pot_nor_gl_1k"
+   ]
+  },
+  "4bb4f1d97c72b6b90bdc.webp": {
+   "bytes": 38762,
+   "used_by": [
+    "interiors:potted_plant_01_pot_diff_1k"
+   ]
+  },
+  "9bcdafd2816adc8d80b3.webp": {
+   "bytes": 24218,
+   "used_by": [
+    "interiors:potted_plant_01_pot_rough_1k"
+   ]
+  },
+  "da8a861963b09e9d8893.webp": {
+   "bytes": 47222,
+   "used_by": [
+    "interiors:RUG-DINING"
+   ]
+  },
+  "30362501bf3e30b03bd7.webp": {
+   "bytes": 55732,
+   "used_by": [
+    "interiors:RUG-LIVING"
+   ]
+  },
+  "8ec8747bcb139a3ce7dd.webp": {
+   "bytes": 88570,
+   "used_by": [
+    "interiors:INT-MARBLE-SPLASH_albedo"
+   ]
+  },
+  "b148b8b54e56decaa90e.webp": {
+   "bytes": 3676,
+   "used_by": [
+    "interiors:TILE-SHOWER-SAGE"
+   ]
+  },
+  "e8655712eb03f9e3912b.webp": {
+   "bytes": 85560,
+   "used_by": [
+    "interiors:INT-TOWEL-SAGE_albedo"
+   ]
+  },
+  "573ced655367571f5751.webp": {
+   "bytes": 102156,
+   "used_by": [
+    "interiors:INT-TOWEL-COTTON_albedo"
+   ]
+  },
+  "7c6c40cd3adb183f4332.webp": {
+   "bytes": 21176,
+   "used_by": [
+    "interiors:ceramic_vase_03_nor_gl_1k"
+   ]
+  },
+  "8d33294a849cfdf86794.webp": {
+   "bytes": 18982,
+   "used_by": [
+    "interiors:ceramic_vase_03_diff_1k"
+   ]
+  },
+  "175a0dfe188d6b30c5f6.webp": {
+   "bytes": 20558,
+   "used_by": [
+    "interiors:ceramic_vase_03_rough_1k"
+   ]
+  },
+  "23908a2db8908d633b50.webp": {
+   "bytes": 13678,
+   "used_by": [
+    "interiors:ceramic_vase_02_nor_gl_1k"
+   ]
+  },
+  "37d0376f8e05f86247b1.webp": {
+   "bytes": 10644,
+   "used_by": [
+    "interiors:ceramic_vase_02_diff_1k"
+   ]
+  },
+  "8ed5df814c3621caf800.webp": {
+   "bytes": 27810,
+   "used_by": [
+    "interiors:ceramic_vase_02_rough_1k"
+   ]
+  },
+  "19b9a37d03007510da81.webp": {
+   "bytes": 1800,
+   "used_by": [
+    "interiors:outdoor_table_chair_set_01_chair_nor_gl_1k"
+   ]
+  },
+  "4f5888a90640cb331ee1.webp": {
+   "bytes": 22114,
+   "used_by": [
+    "interiors:outdoor_table_chair_set_01_chair_diff_1k"
+   ]
+  },
+  "22110bdac3664e4b3900.webp": {
+   "bytes": 29928,
+   "used_by": [
+    "interiors:outdoor_table_chair_set_01_chair_arm_1k"
+   ]
+  },
+  "3c7f1f6f1ccb691beebd.webp": {
+   "bytes": 2052,
+   "used_by": [
+    "interiors:outdoor_table_chair_set_01_table_nor_gl_1k"
+   ]
+  },
+  "b0739c4ff93c39cd2e53.webp": {
+   "bytes": 21852,
+   "used_by": [
+    "interiors:outdoor_table_chair_set_01_table_diff_1k"
+   ]
+  },
+  "9842bec2865bd3106b50.webp": {
+   "bytes": 30766,
+   "used_by": [
+    "interiors:outdoor_table_chair_set_01_table_arm_1k"
+   ]
+  },
+  "4a1bf22a6774fb4167bb.webp": {
+   "bytes": 105620,
+   "used_by": [
+    "interiors:tv_still_1k"
+   ]
+  },
+  "dc4969afa0a9dea5dab7.webp": {
+   "bytes": 90952,
+   "used_by": [
+    "roof:oak_veneer_01_diff_2k",
+    "shell:oak_veneer_01_diff_2k"
+   ]
+  },
+  "01d8c811aca1e352e2dd.webp": {
+   "bytes": 12644,
+   "used_by": [
+    "shell:patio_tiles_nor_gl_2k"
+   ]
+  },
+  "8c276069769ebcd258d5.webp": {
+   "bytes": 77540,
+   "used_by": [
+    "shell:MAT-FLOOR-EXT_albedo"
+   ]
+  },
+  "640d677509b48ddb9513.webp": {
+   "bytes": 7270,
+   "used_by": [
+    "shell:patio_tiles_rough_2k"
+   ]
+  },
+  "630659cb397d89e4ce46.webp": {
+   "bytes": 14200,
+   "used_by": [
+    "shell:large_floor_tiles_02_nor_gl_2k"
+   ]
+  },
+  "895ec225788a59b97a56.webp": {
+   "bytes": 286492,
+   "used_by": [
+    "shell:MAT-FLOOR-WET_albedo"
+   ]
+  },
+  "2e7abbc066cf33fdefeb.webp": {
+   "bytes": 165576,
+   "used_by": [
+    "shell:large_floor_tiles_02_rough_2k"
+   ]
+  },
+  "6754f80bb55d5388897a.webp": {
+   "bytes": 295880,
+   "used_by": [
+    "shell:MAT-FLOOR-PORCELAIN_albedo"
+   ]
+  },
+  "a41790ab8f2760c8cc14.webp": {
+   "bytes": 449162,
+   "used_by": [
+    "site:gravelly_sand_nor_gl_2k"
+   ]
+  },
+  "27f3f6c5902a187244af.webp": {
+   "bytes": 312764,
+   "used_by": [
+    "site:gravelly_sand_diff_2k"
+   ]
+  },
+  "50ec8097b7995a2b24ca.webp": {
+   "bytes": 7432,
+   "used_by": [
+    "site:gravelly_sand_rough_2k"
+   ]
+  },
+  "9696c7d31e9384dffb8f.webp": {
+   "bytes": 412590,
+   "used_by": [
+    "site:acg_woodchips003_nor_gl_2k"
+   ]
+  },
+  "7ed51c9264d34b082342.webp": {
+   "bytes": 65958,
+   "used_by": [
+    "site:SITE-BED-MULCH-WOODCHIP_albedo"
+   ]
+  },
+  "cf4b7ee7c51eec945ea9.webp": {
+   "bytes": 274298,
+   "used_by": [
+    "site:acg_woodchips003_rough_2k"
+   ]
+  },
+  "77944f3510ee9a4bcf07.webp": {
+   "bytes": 111972,
+   "used_by": [
+    "site:SITE-ENV-BOULDER_albedo"
+   ]
+  },
+  "8a528bb87d5767542e63.webp": {
+   "bytes": 209936,
+   "used_by": [
+    "site:acg_pavingstones144_nor_gl_2k"
+   ]
+  },
+  "b8b3f7a0e31c0ce8db98.webp": {
+   "bytes": 123414,
+   "used_by": [
+    "site:SITE-PAVERS-ILLUSTRATIVE_albedo"
+   ]
+  },
+  "4736dc59df8d1c41b947.webp": {
+   "bytes": 59990,
+   "used_by": [
+    "site:acg_pavingstones144_rough_2k"
+   ]
+  },
+  "a2f1e409b61031943517.webp": {
+   "bytes": 366612,
+   "used_by": [
+    "site:acg_gravel037_nor_gl_2k"
+   ]
+  },
+  "5e22df6777d19a4eaa18.webp": {
+   "bytes": 84640,
+   "used_by": [
+    "site:SITE-PARKING-GRAVEL-ILLUSTRATIVE_albedo"
+   ]
+  },
+  "e3ea821d88f4756a000d.webp": {
+   "bytes": 212928,
+   "used_by": [
+    "site:acg_gravel037_rough_2k"
+   ]
+  },
+  "75baacff433fe05ffbf6.webp": {
+   "bytes": 7672,
+   "used_by": [
+    "site:ENV-CROTON"
+   ]
+  },
+  "a3157199fb55bc313a47.webp": {
+   "bytes": 7880,
+   "used_by": [
+    "site:ENV-HIBISCUS"
+   ]
+  },
+  "96c8256dd92936ba83ab.webp": {
+   "bytes": 7446,
+   "used_by": [
+    "site:ENV-HELICONIA"
+   ]
+  },
+  "a03096310d40d4383ff4.webp": {
+   "bytes": 8394,
+   "used_by": [
+    "site:ENV-PALM-BARK",
+    "site_far:ENV-PALM-BARK"
+   ]
+  },
+  "6042f036e636fa1906a0.webp": {
+   "bytes": 7176,
+   "used_by": [
+    "site:ENV-PALM-FROND",
+    "site_far:ENV-PALM-FROND"
+   ]
+  },
+  "8aa7379098bf1024b63c.webp": {
+   "bytes": 7470,
+   "used_by": [
+    "site:ENV-GROUNDCOVER"
+   ]
+  },
+  "69fb22f230d229440b38.webp": {
+   "bytes": 373168,
+   "used_by": [
+    "site:acg_grass005_nor_gl_2k",
+    "site_far:acg_grass005_nor_gl_2k"
+   ]
+  },
+  "2bfa7982caedc5dadb51.webp": {
+   "bytes": 86126,
+   "used_by": [
+    "site:SITE-LAWN-TROPICAL_albedo",
+    "site_far:SITE-LAWN-TROPICAL_albedo"
+   ]
+  },
+  "3717cf8b570c41313a5d.webp": {
+   "bytes": 351498,
+   "used_by": [
+    "site:acg_grass005_rough_2k",
+    "site_far:acg_grass005_rough_2k"
+   ]
+  },
+  "c201df1e3d79fef1cb37.webp": {
+   "bytes": 5816,
+   "used_by": [
+    "site:ENV-BROADLEAF",
+    "site_far:ENV-BROADLEAF"
+   ]
+  },
+  "1804f0822394ef967a1d.webp": {
+   "bytes": 37440,
+   "used_by": [
+    "site:pachira_aquatica_01_bark_nor_gl_1k"
+   ]
+  },
+  "309e88a19a16c5539310.webp": {
+   "bytes": 32398,
+   "used_by": [
+    "site:pachira_aquatica_01_bark_diff_1k"
+   ]
+  },
+  "ad79db630c557865fc4e.webp": {
+   "bytes": 14198,
+   "used_by": [
+    "site:pachira_aquatica_01_bark_arm_1k"
+   ]
+  },
+  "474cf7a2517d5e85f9fd.webp": {
+   "bytes": 22736,
+   "used_by": [
+    "site:pachira_aquatica_01_leaves_nor_gl_1k"
+   ]
+  },
+  "af2149a36ce160f74886.webp": {
+   "bytes": 13396,
+   "used_by": [
+    "site:pachira_aquatica_01_leaves_diff_1k"
+   ]
+  },
+  "6b8305b95b11c0f59a6c.webp": {
+   "bytes": 6254,
+   "used_by": [
+    "site:pachira_aquatica_01_leaves_arm_1k"
+   ]
+  },
+  "ed480031b4ae984538de.webp": {
+   "bytes": 17200,
+   "used_by": [
+    "site:fern_02_nor_gl_1k"
+   ]
+  },
+  "97ac1203b77939314980.webp": {
+   "bytes": 13550,
+   "used_by": [
+    "site:fern_02_diff_1k"
+   ]
+  },
+  "27537150ac64a4bd1bd1.webp": {
+   "bytes": 19166,
+   "used_by": [
+    "site:fern_02_arm_1k"
+   ]
+  },
+  "6a22517f8701970e1376.webp": {
+   "bytes": 27782,
+   "used_by": [
+    "site:shrub_02_nor_gl_1k"
+   ]
+  },
+  "551d5590c4a11bc3f4c0.webp": {
+   "bytes": 19464,
+   "used_by": [
+    "site:shrub_02_diff_1k"
+   ]
+  },
+  "05d6a997c63afb397b7f.webp": {
+   "bytes": 9430,
+   "used_by": [
+    "site:shrub_02_arm_1k"
+   ]
+  },
+  "42b85336d88b9eaab9e5.webp": {
+   "bytes": 32248,
+   "used_by": [
+    "site:shrub_03_nor_gl_1k"
+   ]
+  },
+  "f91d37d2d9235c29807e.webp": {
+   "bytes": 26738,
+   "used_by": [
+    "site:shrub_03_diff_1k"
+   ]
+  },
+  "bb7ea728bc04e64bfadc.webp": {
+   "bytes": 8552,
+   "used_by": [
+    "site:shrub_03_arm_1k"
+   ]
+  },
+  "169e416f43cd0f7e2f52.webp": {
+   "bytes": 22040,
+   "used_by": [
+    "site:periwinkle_plant_nor_gl_1k"
+   ]
+  },
+  "df68258fead80f37460b.webp": {
+   "bytes": 23252,
+   "used_by": [
+    "site:periwinkle_plant_diff_1k"
+   ]
+  },
+  "ea5af0a6bca5eac167a3.webp": {
+   "bytes": 5730,
+   "used_by": [
+    "site:periwinkle_plant_arm_1k"
+   ]
+  },
+  "47c5bd2e82ea3f97b7af.webp": {
+   "bytes": 57762,
+   "used_by": [
+    "site:flower_gazania_nor_gl_1k"
+   ]
+  },
+  "1f3ea101d5c3a71c6e60.webp": {
+   "bytes": 35954,
+   "used_by": [
+    "site:flower_gazania_diff_1k"
+   ]
+  },
+  "7f6884d92223add0f093.webp": {
+   "bytes": 21590,
+   "used_by": [
+    "site:flower_gazania_arm_1k"
+   ]
+  },
+  "0c03c5b4866f1d0cde4e.webp": {
+   "bytes": 19410,
+   "used_by": [
+    "site:shrub_sorrel_01_nor_gl_1k"
+   ]
+  },
+  "9d4a8f2dfc63d66677b9.webp": {
+   "bytes": 16454,
+   "used_by": [
+    "site:shrub_sorrel_01_diff_1k"
+   ]
+  },
+  "0308bf95ef7dd1c7a2eb.webp": {
+   "bytes": 8044,
+   "used_by": [
+    "site:shrub_sorrel_01_arm_1k"
+   ]
+  },
+  "b59721f46e957d7150c9.webp": {
+   "bytes": 24848,
+   "used_by": [
+    "site:shrub_04_nor_gl_1k"
+   ]
+  },
+  "e0bce109c039995beca0.webp": {
+   "bytes": 18024,
+   "used_by": [
+    "site:shrub_04_diff_1k"
+   ]
+  },
+  "d5bfe4e8e5b36d80a2d3.webp": {
+   "bytes": 8670,
+   "used_by": [
+    "site:shrub_04_arm_1k"
+   ]
+  },
+  "c47bee66b1342a594284.webp": {
+   "bytes": 109014,
+   "used_by": [
+    "site:leafy_grass_nor_gl_2k"
+   ]
+  },
+  "c930c2cab61e54cc4921.webp": {
+   "bytes": 3820,
+   "used_by": [
+    "site:SITE-XG-PATH-JOINT_albedo"
+   ]
+  },
+  "6642124150d65b04a650.webp": {
+   "bytes": 3850,
+   "used_by": [
+    "site:leafy_grass_rough_2k"
+   ]
+  },
+  "be5e03fe7cd4985688ff.webp": {
+   "bytes": 72142,
+   "used_by": [
+    "site:SITE-XG-PAVER_albedo"
+   ]
+  },
+  "297d2c8e4d469f36076b.webp": {
+   "bytes": 41140,
+   "used_by": [
+    "site:grass_bermuda_01_nor_gl_1k"
+   ]
+  },
+  "f2aedb6373be2390dc7e.webp": {
+   "bytes": 13764,
+   "used_by": [
+    "site:grass_bermuda_01_diff_1k"
+   ]
+  },
+  "d84a62303d525754e311.webp": {
+   "bytes": 18644,
+   "used_by": [
+    "site:grass_bermuda_01_arm_1k"
+   ]
+  },
+  "9097d07da78d82cbcfe0.webp": {
+   "bytes": 17144,
+   "used_by": [
+    "site:covered_car_nor_gl_1k"
+   ]
+  },
+  "38bbac130da55e980ba4.webp": {
+   "bytes": 23172,
+   "used_by": [
+    "site:covered_car_diff_1k"
+   ]
+  },
+  "f0de174ff5e229e995de.webp": {
+   "bytes": 38942,
+   "used_by": [
+    "site:covered_car_arm_1k"
+   ]
+  },
+  "a2b02079a991d9553ba8.webp": {
+   "bytes": 9596,
+   "used_by": [
+    "site_far:ENV-FAR-CANOPY"
+   ]
+  }
+ }
+}

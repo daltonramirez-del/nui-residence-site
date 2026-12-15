@@ -1,0 +1,62 @@
+{
+ "note": "P4E hall picture wall, west hall wall between DR-04 and DR-05 (decor, not in the estimate). Public build: neutral placeholder prints; a private owner build swaps in the owner's photographs.",
+ "wall_x": 4.1,
+ "faces": "+x",
+ "floor_m": 0.0,
+ "frame_mm": 45,
+ "depth_mm": 30,
+ "frames": [
+  {
+   "id": "F1",
+   "img": "data/decor/print_P1.jpg",
+   "center": [
+    6.66,
+    1.895
+   ],
+   "photo": [
+    0.5,
+    0.463
+   ],
+   "mat_mm": 70
+  },
+  {
+   "id": "F2",
+   "img": "data/decor/print_P2.jpg",
+   "center": [
+    7.5,
+    1.895
+   ],
+   "photo": [
+    0.3,
+    0.47
+   ],
+   "mat_mm": 70
+  },
+  {
+   "id": "F3",
+   "img": "data/decor/print_P3.jpg",
+   "center": [
+    6.66,
+    1.095
+   ],
+   "photo": [
+    0.4,
+    0.5
+   ],
+   "mat_mm": 70
+  },
+  {
+   "id": "F4",
+   "img": "data/decor/print_P4.jpg",
+   "center": [
+    7.5,
+    1.095
+   ],
+   "photo": [
+    0.52,
+    0.4
+   ],
+   "mat_mm": 70
+  }
+ ]
+}

@@ -40,16 +40,6 @@
   "bathrooms": 2,
   "clerestory_glass_m2": 3.6666
  },
- "estimate_bzd": {
-  "construction_total": 550788.39,
-  "project_total": 591788.39,
-  "project_with_ac": 609861.69,
-  "budget_target": 390000,
-  "above_target": 201788.39,
-  "above_target_pct": 51.7,
-  "target_note": "the owner's budget figure is a comparison, not a limit; it included parking, which is excluded here",
-  "basis": "preliminary estimate (QS review pending); BZD; not a quotation"
- },
  "holds": [
   "certified boundary survey, levels and orientation",
   "wastewater feasibility and setbacks",

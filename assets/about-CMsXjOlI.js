@@ -1,4 +1,4 @@
-import{c as e,s as t,u as n}from"./index-OIz9KB1V.js";var r={title:`Project`,async mount(r){let i=await n(),a=i.estimate_bzd,o=i.open_decisions_open;r.innerHTML=`<section class="wrap" style="padding-top:2.2rem">
+import{c as e,s as t,u as n}from"./index-CE9cR8-h.js";var r={title:`Project`,async mount(r){let i=await n(),a=i.estimate_bzd,o=i.open_decisions_open;r.innerHTML=`<section class="wrap" style="padding-top:2.2rem">
       <div class="eyebrow">${t(i.option)}</div><h1 style="font-size:clamp(2rem,4vw,3.2rem)">About the project</h1>
       <p>${t(i.title)} — ${t(i.option)}, a single-storey home in ${t(i.location)}. This site presents drawing issue ${t(i.issue)}, revision ${t(i.revision)}.</p>
       <p><strong>${i.status_lines.map(t).join(` · `)}</strong></p>

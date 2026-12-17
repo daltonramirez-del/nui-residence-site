@@ -1,4 +1,4 @@
-import{c as e,p as t,s as n,y as r}from"./index-DEsyeNFl.js";function i(){let{brand:r,home:i}=e();return`<div class="loading nui-loader" id="loading" role="status">
+import{c as e,p as t,s as n,y as r}from"./index-DEUE3ahq.js";function i(){let{brand:r,home:i}=e();return`<div class="loading nui-loader" id="loading" role="status">
     <img alt="" fetchpriority="high" src="./gallery/${encodeURIComponent(i.hero)}.webp">
     <div class="loader-copy"><span class="brand-mark">${t(r.mark)}</span>
     <div class="eyebrow">${t(r.name)}</div>

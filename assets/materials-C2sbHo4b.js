@@ -1,0 +1,11 @@
+import{g as e,p as t}from"./index-COcVi_Ct.js";var n=[[/ROOF|FASCIA/,`linear-gradient(135deg,#3b3f3e,#2a2d2c)`],[/SOFFIT|CEIL.*TIMBER/,`linear-gradient(135deg,#b88a5c,#9a7654)`],[/STONE/,`linear-gradient(135deg,#a59886,#8c806e)`],[/RENDER|PLASTER|WALL-EXT|EXT-WALL/,`linear-gradient(135deg,#efebe3,#ddd7cb)`],[/PAINT|CEILING|INT-WALL|WALL-INT/,`linear-gradient(135deg,#f6f3ec,#e8e3d9)`],[/TILE|PORCELAIN|FLOOR/,`linear-gradient(135deg,#d9d3c7,#c4bdb0)`],[/DECK/,`linear-gradient(135deg,#8f7a63,#76624d)`],[/FRAME|ALUM/,`linear-gradient(135deg,#2b2e2d,#1d1f1e)`],[/GLASS/,`linear-gradient(135deg,#cfdde0,#a9bec3)`],[/GUARD|SLAT|TIMBER|DOOR/,`linear-gradient(135deg,#b38c63,#9a7654)`],[/PLINTH|CONC/,`linear-gradient(135deg,#7d7f7c,#646663)`]],r=(e,t)=>n.find(([n])=>n.test(e)||n.test(t.toUpperCase()))?.[1]??`linear-gradient(135deg,#b7b1a5,#9d978b)`,i={title:`Materials`,async mount(n){n.innerHTML=`<section class="wrap" style="padding-top:2.2rem">
+      <div class="eyebrow">Finishes</div><h2>Materials and finishes</h2>
+      <p>The approved appearance of each finish, as recorded in the project's material register. Colours here are screen approximations taken from the renders;
+      products, colours and specifications are to be confirmed with samples. "BY ENGINEER", "BY SUPPLIER" and similar notes mark items that need professional input.</p>
+      <p style="margin:1.4rem 0 1.8rem"><a class="btn" href="#/explore">See the finishes in 3D</a></p>
+      <div class="swatches">${(await e()).materials.map(e=>`<article class="swatch">
+        <div class="chip-img" style="background:${r(e.id,e.name)}" role="img" aria-label="Colour approximation: ${t(e.colour)}"></div>
+        <div class="body"><h3>${t(e.name[0].toUpperCase()+e.name.slice(1))}</h3>
+        <p style="margin:.1rem 0 .4rem;color:var(--muted)">${t(e.colour)} · ${t(e.applies_to)}</p>
+        <span class="badge">${t(e.status)}</span> <small style="color:var(--muted)">${t(e.id)}</small></div></article>`).join(``)}</div>
+    </section>`}};export{i as page};

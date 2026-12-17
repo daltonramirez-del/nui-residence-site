@@ -1,5 +1,5 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./materials-C2sbHo4b.js","./index-COcVi_Ct.js","./index-hYoOdT5P.css"])))=>i.map(i=>d[i]);
-import{c as e,g as t,h as n,m as r,p as i,t as a,y as o}from"./index-COcVi_Ct.js";var s={title:`Your Home`,async mount(s,c){let[l,u,d]=await Promise.all([t(),n().catch(()=>({items:[]})),o()]),f=d.rooms.find(e=>e.id===`RM-LDK`),p=e=>u.items.find(t=>t.id===e),m=e(),h=m.home,g=p(h.hero),_=p(h.living),v=p(h.axon),y=p(h.kitchen),b=h.dusk.map(p).find(Boolean),x=l.facts,S=(e,t=``,n=!1)=>e?`<picture>${e.avif?`<source srcset="${e.avif}" type="image/avif">`:``}<img src="${e.file}" alt="${i(e.caption)}" width="${e.w}" height="${e.h}" ${n?`fetchpriority="high"`:`loading="lazy"`} class="${t}"></picture>`:``;s.innerHTML=`
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./materials-CC77qYFg.js","./index-DY9XB4Uc.js","./index-Dm7UeiDl.css"])))=>i.map(i=>d[i]);
+import{c as e,g as t,h as n,m as r,p as i,t as a,y as o}from"./index-DY9XB4Uc.js";var s={title:`Your Home`,async mount(s,c){let[l,u,d]=await Promise.all([t(),n().catch(()=>({items:[]})),o()]),f=d.rooms.find(e=>e.id===`RM-LDK`),p=e=>u.items.find(t=>t.id===e),m=e(),h=m.home,g=p(h.hero),_=p(h.living),v=p(h.axon),y=p(h.kitchen),b=h.dusk.map(p).find(Boolean),x=l.facts,S=(e,t=``,n=!1)=>e?`<picture>${e.avif?`<source srcset="${e.avif}" type="image/avif">`:``}<img src="${e.file}" alt="${i(e.caption)}" width="${e.w}" height="${e.h}" ${n?`fetchpriority="high"`:`loading="lazy"`} class="${t}"></picture>`:``;s.innerHTML=`
       <section class="hero residence-intro" aria-label="Introduction">
         ${S(g,``,!0)}
         <div class="veil"></div>
@@ -44,4 +44,4 @@ import{c as e,g as t,h as n,m as r,p as i,t as a,y as o}from"./index-COcVi_Ct.js
         </div>
       </section>
       <section class="wrap"><p class="note">${i(l.illustrative_note)} Structure, roof, foundations, drainage and services are subject to design and approval by
-      registered professionals.</p></section>`;let C=document.createElement(`div`);C.id=`materials`,s.appendChild(C),await(await a(async()=>{let{page:e}=await import(`./materials-C2sbHo4b.js`);return{page:e}},__vite__mapDeps([0,1,2]),import.meta.url)).page.mount(C),c===`materials`&&C.scrollIntoView()}};export{s as page};
+      registered professionals.</p></section>`;let C=document.createElement(`div`);C.id=`materials`,s.appendChild(C),await(await a(async()=>{let{page:e}=await import(`./materials-CC77qYFg.js`);return{page:e}},__vite__mapDeps([0,1,2]),import.meta.url)).page.mount(C),c===`materials`&&C.scrollIntoView()}};export{s as page};
